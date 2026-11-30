@@ -4676,5 +4676,19 @@
     "categoria": "mao-de-obra",
     "criadoEm": "2026-11-30",
     "conciliado": false
+  },
+  {
+    "id": "mx3f8gucuu0m0",
+    "tipo": "despesa",
+    "descricao": "Linhares",
+    "valor": 5000,
+    "vencimento": "2026-11-26",
+    "pagamento": "2026-11-26",
+    "status": "pago",
+    "categoria": "outros",
+    "ofxId": "6b08aa33-e483-4c44-88d0-0f3e2d02e6d6",
+    "conciliado": true,
+    "obs": "TransferÃªncia enviada pelo Pix - Robson Luiz Vieira - â€¢â€¢â€¢.088.977-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 548082596-9",
+    "criadoEm": "2026-11-30"
   }
 ]
