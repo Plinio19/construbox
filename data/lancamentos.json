@@ -4674,5 +4674,17 @@
     "obraNome": "Querencia",
     "categoria": "parcela",
     "criadoEm": "2026-11-30"
+  },
+  {
+    "id": "mx3fekmk5lh75",
+    "tipo": "receita",
+    "descricao": "Querencia \u0014 30 Dias 20% \u0014 Saldo Restante",
+    "valor": 7000,
+    "vencimento": "2026-11-30",
+    "status": "pendente",
+    "obraId": "mvqoexry612dj",
+    "obraNome": "Querencia",
+    "categoria": "Contrato",
+    "criadoEm": "2026-11-30"
   }
 ]
