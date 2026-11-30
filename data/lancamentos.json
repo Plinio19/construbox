@@ -3218,7 +3218,7 @@
     "pagamento": "2026-11-23",
     "ofxId": "6b04a306-fb40-43af-a2fd-6e202eb40620",
     "conciliado": true,
-    "obs": "TransferÃªncia recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - STONE IP S.A. (0197) AgÃªncia: 1 Conta: 61834445-1"
+    "obs": "Transferência recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - STONE IP S.A. (0197) Agência: 1 Conta: 61834445-1"
   },
   {
     "id": "muvgcm4iq2mv4",
@@ -4360,7 +4360,7 @@
     "conciliado": true,
     "pagamento": "2026-11-26",
     "ofxId": "6b088c04-7e8b-4a2f-a3a3-a715229c1c9f",
-    "obs": "TransferÃªncia enviada pelo Pix - MARCOS DE ANDRADE XA - 42.515.525/0001-00 - BANCO INTER (0077) AgÃªncia: 1 Conta: 51370697-6"
+    "obs": "Transferência enviada pelo Pix - MARCOS DE ANDRADE XA - 42.515.525/0001-00 - BANCO INTER (0077) Agência: 1 Conta: 51370697-6"
   },
   {
     "id": "mwjjhbi6m6sla",
@@ -4547,7 +4547,7 @@
     "pagamento": "2026-11-26",
     "ofxId": "6b087d88-5e32-4b92-a097-2a9a2bd96de3",
     "conciliado": true,
-    "obs": "TransferÃªncia recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - ASAAS IP S.A. (0461) AgÃªncia: 1 Conta: 4719389-1"
+    "obs": "Transferência recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - ASAAS IP S.A. (0461) Agência: 1 Conta: 4719389-1"
   },
   {
     "id": "mwtk6vt4qwm0g",
@@ -4623,7 +4623,7 @@
   {
     "id": "mx3f3051xgenq",
     "tipo": "receita",
-    "descricao": "Itaobim \u0014 45 Dias 20% — Saldo Restante",
+    "descricao": "Itaobim \u0014 45 Dias 20% \u0014 Saldo Restante",
     "valor": 1000,
     "vencimento": "2026-10-30",
     "status": "pago",
@@ -4634,7 +4634,7 @@
     "pagamento": "2026-11-26",
     "ofxId": "6b087d88-5e32-4b92-a097-2a9a2bd96de3",
     "conciliado": true,
-    "obs": "TransferÃªncia recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - ASAAS IP S.A. (0461) AgÃªncia: 1 Conta: 4719389-1"
+    "obs": "Transferência recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - ASAAS IP S.A. (0461) Agência: 1 Conta: 4719389-1"
   },
   {
     "id": "mx3f854dx7v60",
@@ -4660,20 +4660,18 @@
     "categoria": "outros",
     "ofxId": "6b08aa33-e483-4c44-88d0-0f3e2d02e6d6",
     "conciliado": true,
-    "obs": "TransferÃªncia enviada pelo Pix - Robson Luiz Vieira - â€¢â€¢â€¢.088.977-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 548082596-9",
+    "obs": "Transferência enviada pelo Pix - Robson Luiz Vieira - ⬢⬢⬢.088.977-⬢⬢ - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 548082596-9",
     "criadoEm": "2026-11-30"
   },
   {
     "id": "mx3f9ww591jo5",
     "tipo": "receita",
-    "descricao": "Querencia \u0014 60 DIAS 20%  — saldo restante",
-    "valor": 19000,
+    "descricao": "Querencia \u0014 60 DIAS 20%  \u0014 saldo restante",
+    "valor": 22000,
     "vencimento": "2026-10-27",
-    "status": "pendente",
+    "status": "vencido",
     "obraId": "mvqoexry612dj",
     "obraNome": "Querencia",
-    "clienteId": "mrz62fjbnfipo",
-    "clienteNome": "HOTEL IN BOX LTDA",
     "categoria": "parcela",
     "criadoEm": "2026-11-30"
   }
