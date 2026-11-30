@@ -4633,11 +4633,14 @@
     "descricao": "Itaobim \u0014 45 Dias 20% — Saldo Restante",
     "valor": 1000,
     "vencimento": "2026-10-30",
-    "status": "pendente",
+    "status": "pago",
     "obraId": "muvgdha4idblq",
     "obraNome": "Itaobim",
     "categoria": "parcela",
     "criadoEm": "2026-11-30",
-    "conciliado": false
+    "pagamento": "2026-11-26",
+    "ofxId": "6b087d88-5e32-4b92-a097-2a9a2bd96de3",
+    "conciliado": true,
+    "obs": "TransferÃªncia recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - ASAAS IP S.A. (0461) AgÃªncia: 1 Conta: 4719389-1"
   }
 ]
