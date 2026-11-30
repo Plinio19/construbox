@@ -4626,5 +4626,18 @@
     "obraNome": "Itaobim",
     "criadoEm": "2026-11-23",
     "conciliado": false
+  },
+  {
+    "id": "mx3f3051xgenq",
+    "tipo": "receita",
+    "descricao": "Itaobim \u0014 45 Dias 20% — Saldo Restante",
+    "valor": 1000,
+    "vencimento": "2026-10-30",
+    "status": "pendente",
+    "obraId": "muvgdha4idblq",
+    "obraNome": "Itaobim",
+    "categoria": "parcela",
+    "criadoEm": "2026-11-30",
+    "conciliado": false
   }
 ]
