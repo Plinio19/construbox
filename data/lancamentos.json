@@ -3208,13 +3208,17 @@
     "id": "muvgbt5eqvl7p",
     "tipo": "receita",
     "descricao": "Itaobim \u0014 45 dias 20%",
-    "valor": 11000,
+    "valor": 10000,
     "vencimento": "2026-10-30",
-    "status": "vencido",
+    "status": "pago",
     "obraId": "muvgdha4idblq",
     "obraNome": "Itaobim",
     "categoria": "parcela",
-    "criadoEm": "2026-10-06"
+    "criadoEm": "2026-10-06",
+    "pagamento": "2026-11-23",
+    "ofxId": "6b04a306-fb40-43af-a2fd-6e202eb40620",
+    "conciliado": true,
+    "obs": "TransferÃªncia recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - STONE IP S.A. (0197) AgÃªncia: 1 Conta: 61834445-1"
   },
   {
     "id": "muvgcm4iq2mv4",
@@ -3884,7 +3888,7 @@
     "pagamento": "2026-11-19",
     "ofxId": "6aff5c9e-6432-41e4-a550-c086934bdbda",
     "conciliado": true,
-    "obs": "TransferÃªncia recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - STONE IP S.A. (0197) AgÃªncia: 1 Conta: 61834445-1"
+    "obs": "Transferência recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - STONE IP S.A. (0197) Agência: 1 Conta: 61834445-1"
   },
   {
     "id": "mvqobcav58sx7",
@@ -3960,7 +3964,7 @@
     "pagamento": "2026-11-20",
     "ofxId": "6b00817b-5735-4a33-9139-a8b6f966594e",
     "conciliado": true,
-    "obs": "TransferÃªncia enviada pelo Pix - Ernandes Vieira Pereira - â€¢â€¢â€¢.854.163-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 9423015-3"
+    "obs": "Transferência enviada pelo Pix - Ernandes Vieira Pereira - ⬢⬢⬢.854.163-⬢⬢ - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 9423015-3"
   },
   {
     "id": "mvqoekvg480ws",
@@ -4492,7 +4496,7 @@
     "conciliado": true,
     "pagamento": "2026-11-20",
     "ofxId": "6b00817b-5735-4a33-9139-a8b6f966594e",
-    "obs": "TransferÃªncia enviada pelo Pix - Ernandes Vieira Pereira - â€¢â€¢â€¢.854.163-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 9423015-3"
+    "obs": "Transferência enviada pelo Pix - Ernandes Vieira Pereira - ⬢⬢⬢.854.163-⬢⬢ - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 9423015-3"
   },
   {
     "id": "mwjjsm59y7phk",
@@ -4508,7 +4512,7 @@
     "conciliado": true,
     "pagamento": "2026-11-20",
     "ofxId": "6b003304-0113-497b-9577-93513dc1a0b2",
-    "obs": "TransferÃªncia enviada pelo Pix - Ricardo Monteiro Menino - â€¢â€¢â€¢.486.778-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 29224805-6"
+    "obs": "Transferência enviada pelo Pix - Ricardo Monteiro Menino - ⬢⬢⬢.486.778-⬢⬢ - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 29224805-6"
   },
   {
     "id": "mwtk4t2ns1tjf",
@@ -4535,13 +4539,13 @@
     "categoria": "reembolso",
     "ofxId": "6afc7f63-d1e6-422f-9d58-23e34cc20dd3",
     "conciliado": true,
-    "obs": "TransferÃªncia recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - STONE IP S.A. (0197) AgÃªncia: 1 Conta: 61834445-1",
+    "obs": "Transferência recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - STONE IP S.A. (0197) Agência: 1 Conta: 61834445-1",
     "criadoEm": "2026-11-23"
   },
   {
     "id": "mwtk6ua3duk2z",
     "tipo": "receita",
-    "descricao": "Querencia \u0014 30 DIAS 20% — saldo restante",
+    "descricao": "Querencia \u0014 30 DIAS 20% \u0014 saldo restante",
     "valor": 17000,
     "vencimento": "2026-10-27",
     "status": "pendente",
@@ -4563,7 +4567,7 @@
     "categoria": "outros",
     "ofxId": "6aff5c9e-6432-41e4-a550-c086934bdbda",
     "conciliado": true,
-    "obs": "TransferÃªncia recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - STONE IP S.A. (0197) AgÃªncia: 1 Conta: 61834445-1",
+    "obs": "Transferência recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - STONE IP S.A. (0197) Agência: 1 Conta: 61834445-1",
     "criadoEm": "2026-11-23"
   },
   {
@@ -4580,12 +4584,12 @@
     "conciliado": true,
     "pagamento": "2026-11-20",
     "ofxId": "6b00c631-d743-45b6-acfd-4bd381fd59b9",
-    "obs": "TransferÃªncia enviada pelo Pix - KAIO NATAN GOMES SOARES - â€¢â€¢â€¢.595.508-â€¢â€¢ - ARQ IP LTDA AgÃªncia: 1 Conta: 178775298560405904-7"
+    "obs": "Transferência enviada pelo Pix - KAIO NATAN GOMES SOARES - ⬢⬢⬢.595.508-⬢⬢ - ARQ IP LTDA Agência: 1 Conta: 178775298560405904-7"
   },
   {
     "id": "mwtk8pgg4qckt",
     "tipo": "despesa",
-    "descricao": "60 DIASS 20% — saldo restante",
+    "descricao": "60 DIASS 20% \u0014 saldo restante",
     "valor": 12000,
     "vencimento": "2026-10-27",
     "status": "pendente",
@@ -4608,7 +4612,7 @@
     "conciliado": true,
     "pagamento": "2026-11-20",
     "ofxId": "6b00c64f-8e07-4d26-883e-34de2d43bd75",
-    "obs": "TransferÃªncia enviada pelo Pix - Ricardo Monteiro Menino - â€¢â€¢â€¢.486.778-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 29224805-6"
+    "obs": "Transferência enviada pelo Pix - Ricardo Monteiro Menino - ⬢⬢⬢.486.778-⬢⬢ - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 29224805-6"
   },
   {
     "id": "mwtk9rmxnvye5",
