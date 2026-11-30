@@ -4677,7 +4677,7 @@
     "pagamento": "2026-11-30",
     "ofxId": "6b0d7a29-3626-42c7-9993-c29175801e37",
     "conciliado": true,
-    "obs": "TransferÃªncia recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - ASAAS IP S.A. (0461) AgÃªncia: 1 Conta: 4719389-1"
+    "obs": "Transferência recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - ASAAS IP S.A. (0461) Agência: 1 Conta: 4719389-1"
   },
   {
     "id": "mx3fekmk5lh75",
@@ -4693,18 +4693,34 @@
     "pagamento": "2026-11-30",
     "ofxId": "6b0d7a29-3626-42c7-9993-c29175801e37",
     "conciliado": true,
-    "obs": "TransferÃªncia recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - ASAAS IP S.A. (0461) AgÃªncia: 1 Conta: 4719389-1"
+    "obs": "Transferência recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - ASAAS IP S.A. (0461) Agência: 1 Conta: 4719389-1"
   },
   {
     "id": "mx3ffior3pnja",
     "tipo": "receita",
-    "descricao": "Querencia \u0014 60 DIAS 20%  \u0014 saldo restante — saldo restante",
+    "descricao": "Querencia \u0014 60 DIAS 20%  \u0014 saldo restante \u0014 saldo restante",
     "valor": 19000,
     "vencimento": "2026-10-27",
     "status": "pendente",
     "obraId": "mvqoexry612dj",
     "obraNome": "Querencia",
     "categoria": "parcela",
+    "criadoEm": "2026-11-30"
+  },
+  {
+    "id": "mx3k4r3rgqpv6",
+    "tipo": "despesa",
+    "descricao": "Marmitas De Volta Em Itu",
+    "valor": 675,
+    "vencimento": "2026-11-07",
+    "pagamento": "2026-11-07",
+    "status": "pago",
+    "obraId": "msdeofmyzr99o",
+    "obraNome": "Itu",
+    "categoria": "outros",
+    "ofxId": "6aef6e7e-6d3c-4816-8f3c-1a0b00fbecdb",
+    "conciliado": true,
+    "obs": "TransferÃªncia enviada pelo Pix - JOSE FERREIRA DA CUNHA NETO - â€¢â€¢â€¢.585.278-â€¢â€¢ - ITAÃš UNIBANCO S.A. (0341) AgÃªncia: 6850 Conta: 12050-9",
     "criadoEm": "2026-11-30"
   }
 ]
