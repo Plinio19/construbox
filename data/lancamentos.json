@@ -4836,5 +4836,19 @@
     "categoria": "mao-de-obra",
     "criadoEm": "2026-12-02",
     "conciliado": false
+  },
+  {
+    "id": "mx61yki27v2v0",
+    "tipo": "despesa",
+    "descricao": "Mão De Obra Linhares",
+    "valor": 5000,
+    "vencimento": "2026-12-01",
+    "pagamento": "2026-12-01",
+    "status": "pago",
+    "categoria": "mao-de-obra",
+    "ofxId": "6b0f2aec-3661-4f74-ade0-1ddcc8a4da9a",
+    "conciliado": true,
+    "obs": "TransferÃªncia enviada pelo Pix - Robson Luiz Vieira - â€¢â€¢â€¢.088.977-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 548082596-9",
+    "criadoEm": "2026-12-02"
   }
 ]
