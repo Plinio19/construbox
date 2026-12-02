@@ -4583,13 +4583,17 @@
     "id": "mwtk8pgg4qckt",
     "tipo": "despesa",
     "descricao": "60 DIASS 20% \u0014 saldo restante",
-    "valor": 12000,
+    "valor": 500,
     "vencimento": "2026-10-27",
-    "status": "pendente",
+    "status": "pago",
     "obraId": "mvqoexry612dj",
     "obraNome": "Querencia",
     "categoria": "mao-de-obra",
-    "criadoEm": "2026-11-23"
+    "criadoEm": "2026-11-23",
+    "pagamento": "2026-11-29",
+    "ofxId": "6b0cae8b-c07a-4384-98f4-11f8551853e0",
+    "conciliado": true,
+    "obs": "TransferÃªncia enviada pelo Pix - Erik Henrique De Paula Torres - â€¢â€¢â€¢.477.668-â€¢â€¢ - PICPAY (0380) AgÃªncia: 1 Conta: 67147929-6"
   },
   {
     "id": "mwtk9i9nw6cc7",
