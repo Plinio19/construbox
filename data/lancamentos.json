@@ -4725,5 +4725,18 @@
     "conciliado": true,
     "obs": "TransferÃªncia enviada pelo Pix - JOSE FERREIRA DA CUNHA NETO - â€¢â€¢â€¢.585.278-â€¢â€¢ - ITAÃš UNIBANCO S.A. (0341) AgÃªncia: 6850 Conta: 12050-9",
     "criadoEm": "2026-11-30"
+  },
+  {
+    "id": "mx615l0e5ur18",
+    "tipo": "despesa",
+    "descricao": "Mão De Obra Completa — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante",
+    "valor": 11918,
+    "vencimento": "2026-10-05",
+    "status": "pendente",
+    "categoria": "mao-de-obra",
+    "obraId": "muvgdha4idblq",
+    "obraNome": "Itaobim",
+    "criadoEm": "2026-12-02",
+    "conciliado": false
   }
 ]
