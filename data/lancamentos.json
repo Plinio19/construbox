@@ -4771,5 +4771,21 @@
     "categoria": "mao-de-obra",
     "criadoEm": "2026-12-02",
     "conciliado": false
+  },
+  {
+    "id": "mx616wvoiqrma",
+    "tipo": "despesa",
+    "descricao": "Passagem De Onibus",
+    "valor": 2099.1,
+    "vencimento": "2026-11-11",
+    "pagamento": "2026-11-11",
+    "status": "pago",
+    "obraId": "mvqoexry612dj",
+    "obraNome": "Querencia",
+    "categoria": "outros",
+    "ofxId": "6af4ba6a-95ba-4c52-bee3-559f1cfef2b6",
+    "conciliado": true,
+    "obs": "TransferÃªncia enviada pelo Pix - BUS SERVICOS DE AGENDAMENTO S A - 17.289.475/0001-42 - CIELO IP S.A. (0362) AgÃªncia: 1 Conta: 4110360005-5",
+    "criadoEm": "2026-12-02"
   }
 ]
