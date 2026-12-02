@@ -4790,5 +4790,18 @@
     "conciliado": true,
     "obs": "TransferÃªncia enviada pelo Pix - BUS SERVICOS DE AGENDAMENTO S A - 17.289.475/0001-42 - CIELO IP S.A. (0362) AgÃªncia: 1 Conta: 4110360005-5",
     "criadoEm": "2026-12-02"
+  },
+  {
+    "id": "mx61v2y8afis9",
+    "tipo": "despesa",
+    "descricao": "60 Diass 20% \u0014 Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante",
+    "valor": 7900,
+    "vencimento": "2026-10-27",
+    "status": "pendente",
+    "obraId": "mvqoexry612dj",
+    "obraNome": "Querencia",
+    "categoria": "mao-de-obra",
+    "criadoEm": "2026-12-02",
+    "conciliado": false
   }
 ]
