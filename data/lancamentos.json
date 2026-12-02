@@ -4747,13 +4747,16 @@
     "id": "mx6162ds026tc",
     "tipo": "despesa",
     "descricao": "60 Diass 20% \u0014 Saldo Restante — Saldo Restante",
-    "valor": 11500,
+    "valor": 600,
     "vencimento": "2026-10-27",
-    "status": "pendente",
+    "status": "pago",
     "obraId": "mvqoexry612dj",
     "obraNome": "Querencia",
     "categoria": "mao-de-obra",
     "criadoEm": "2026-12-02",
-    "conciliado": false
+    "pagamento": "2026-11-20",
+    "ofxId": "6b006c1d-3d46-4702-b225-c96f2263cc69",
+    "conciliado": true,
+    "obs": "TransferÃªncia enviada pelo Pix - Erik Henrique De Paula Torres - â€¢â€¢â€¢.477.668-â€¢â€¢ - PICPAY (0380) AgÃªncia: 1 Conta: 67147929-6"
   }
 ]
