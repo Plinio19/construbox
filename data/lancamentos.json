@@ -4884,5 +4884,17 @@
     "conciliado": true,
     "obs": "TransferÃªncia recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - ASAAS IP S.A. (0461) AgÃªncia: 1 Conta: 4719389-1",
     "criadoEm": "2026-12-02"
+  },
+  {
+    "id": "mx62357xh4ebb",
+    "tipo": "receita",
+    "descricao": "Querencia \u0014 60 DIAS 20%  \u0014 saldo restante \u0014 saldo restante — saldo restante",
+    "valor": 18200,
+    "vencimento": "2026-10-27",
+    "status": "pendente",
+    "obraId": "mvqoexry612dj",
+    "obraNome": "Querencia",
+    "categoria": "parcela",
+    "criadoEm": "2026-12-02"
   }
 ]
