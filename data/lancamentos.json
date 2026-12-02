@@ -4864,5 +4864,21 @@
     "conciliado": true,
     "obs": "TransferÃªncia recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - ASAAS IP S.A. (0461) AgÃªncia: 1 Conta: 4719389-1",
     "criadoEm": "2026-12-02"
+  },
+  {
+    "id": "mx6233gwq78cd",
+    "tipo": "receita",
+    "descricao": "Diaria Itaobim",
+    "valor": 1200,
+    "vencimento": "2026-12-01",
+    "pagamento": "2026-12-01",
+    "status": "pago",
+    "obraId": "muvgdha4idblq",
+    "obraNome": "Itaobim",
+    "categoria": "adiantamento",
+    "ofxId": "6b0f278e-0a18-41a4-86f2-ef4b55419066",
+    "conciliado": true,
+    "obs": "TransferÃªncia recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - ASAAS IP S.A. (0461) AgÃªncia: 1 Conta: 4719389-1",
+    "criadoEm": "2026-12-02"
   }
 ]
