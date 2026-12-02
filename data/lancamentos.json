@@ -3956,13 +3956,17 @@
     "id": "mvqoekvg480ws",
     "tipo": "despesa",
     "descricao": "ENTREGA DA OBRA ",
-    "valor": 26000,
+    "valor": 14000,
     "vencimento": "2026-10-27",
-    "status": "pendente",
+    "status": "pago",
     "categoria": "mao-de-obra",
     "obraId": "mvqoexry612dj",
     "obraNome": "Querencia",
-    "criadoEm": "2026-11-06"
+    "criadoEm": "2026-11-06",
+    "pagamento": "2026-12-01",
+    "ofxId": "6b0f32b1-eec8-4133-b80e-9069257b4193",
+    "conciliado": true,
+    "obs": "TransferÃªncia enviada pelo Pix - Ernandes Vieira Pereira - â€¢â€¢â€¢.854.163-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 9423015-3"
   },
   {
     "id": "mw4xxoe4qqudr",
