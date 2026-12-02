@@ -4850,5 +4850,19 @@
     "conciliado": true,
     "obs": "TransferÃªncia enviada pelo Pix - Robson Luiz Vieira - â€¢â€¢â€¢.088.977-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 548082596-9",
     "criadoEm": "2026-12-02"
+  },
+  {
+    "id": "mx6232dq8qey0",
+    "tipo": "receita",
+    "descricao": "Recebimento Linhares",
+    "valor": 13000,
+    "vencimento": "2026-12-01",
+    "pagamento": "2026-12-01",
+    "status": "pago",
+    "categoria": "adiantamento",
+    "ofxId": "6b0f278e-0a18-41a4-86f2-ef4b55419066",
+    "conciliado": true,
+    "obs": "TransferÃªncia recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - ASAAS IP S.A. (0461) AgÃªncia: 1 Conta: 4719389-1",
+    "criadoEm": "2026-12-02"
   }
 ]
