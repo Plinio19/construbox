@@ -4992,5 +4992,21 @@
     "conciliado": true,
     "obs": "TransferÃªncia enviada pelo Pix - Ricardo Monteiro Menino - â€¢â€¢â€¢.486.778-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 29224805-6",
     "criadoEm": "2026-12-07"
+  },
+  {
+    "id": "mxd6sh5dumcb9",
+    "tipo": "despesa",
+    "descricao": "Diaria Parado",
+    "valor": 1200,
+    "vencimento": "2026-11-30",
+    "pagamento": "2026-11-30",
+    "status": "pago",
+    "obraId": "muvgdha4idblq",
+    "obraNome": "Itaobim",
+    "categoria": "outros",
+    "ofxId": "6b0df39f-ff7b-4692-8d27-9d8433fc62e6",
+    "conciliado": true,
+    "obs": "TransferÃªncia enviada pelo Pix - Ricardo Monteiro Menino - â€¢â€¢â€¢.486.778-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 29224805-6",
+    "criadoEm": "2026-12-07"
   }
 ]
