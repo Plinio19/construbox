@@ -3966,7 +3966,7 @@
     "pagamento": "2026-12-01",
     "ofxId": "6b0f32b1-eec8-4133-b80e-9069257b4193",
     "conciliado": true,
-    "obs": "TransferÃªncia enviada pelo Pix - Ernandes Vieira Pereira - â€¢â€¢â€¢.854.163-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 9423015-3"
+    "obs": "Transferência enviada pelo Pix - Ernandes Vieira Pereira - ⬢⬢⬢.854.163-⬢⬢ - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 9423015-3"
   },
   {
     "id": "mw4xxoe4qqudr",
@@ -4597,7 +4597,7 @@
     "pagamento": "2026-11-29",
     "ofxId": "6b0cae8b-c07a-4384-98f4-11f8551853e0",
     "conciliado": true,
-    "obs": "TransferÃªncia enviada pelo Pix - Erik Henrique De Paula Torres - â€¢â€¢â€¢.477.668-â€¢â€¢ - PICPAY (0380) AgÃªncia: 1 Conta: 67147929-6"
+    "obs": "Transferência enviada pelo Pix - Erik Henrique De Paula Torres - ⬢⬢⬢.477.668-⬢⬢ - PICPAY (0380) Agência: 1 Conta: 67147929-6"
   },
   {
     "id": "mwtk9i9nw6cc7",
@@ -4629,7 +4629,7 @@
     "conciliado": true,
     "pagamento": "2026-11-28",
     "ofxId": "6b0b4afc-62d6-44d9-b2d0-ccd7257ff675",
-    "obs": "TransferÃªncia enviada pelo Pix - Ricardo Monteiro Menino - â€¢â€¢â€¢.486.778-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 29224805-6"
+    "obs": "Transferência enviada pelo Pix - Ricardo Monteiro Menino - ⬢⬢⬢.486.778-⬢⬢ - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 29224805-6"
   },
   {
     "id": "mx3f3051xgenq",
@@ -4720,7 +4720,7 @@
     "pagamento": "2026-12-01",
     "ofxId": "6b0f278e-0a18-41a4-86f2-ef4b55419066",
     "conciliado": true,
-    "obs": "TransferÃªncia recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - ASAAS IP S.A. (0461) AgÃªncia: 1 Conta: 4719389-1"
+    "obs": "Transferência recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - ASAAS IP S.A. (0461) Agência: 1 Conta: 4719389-1"
   },
   {
     "id": "mx3k4r3rgqpv6",
@@ -4742,19 +4742,22 @@
     "id": "mx615l0e5ur18",
     "tipo": "despesa",
     "descricao": "Mão De Obra Completa — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante",
-    "valor": 11918,
+    "valor": 300,
     "vencimento": "2026-10-05",
-    "status": "pendente",
+    "status": "pago",
     "categoria": "mao-de-obra",
     "obraId": "muvgdha4idblq",
     "obraNome": "Itaobim",
     "criadoEm": "2026-12-02",
-    "conciliado": false
+    "conciliado": true,
+    "pagamento": "2026-12-05",
+    "ofxId": "6b148faf-f68b-4a8d-b6ab-4c86e2210844",
+    "obs": "TransferÃªncia enviada pelo Pix - Ricardo Monteiro Menino - â€¢â€¢â€¢.486.778-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 29224805-6"
   },
   {
     "id": "mx6162ds026tc",
     "tipo": "despesa",
-    "descricao": "60 Diass 20% \u0014 Saldo Restante — Saldo Restante",
+    "descricao": "60 Diass 20% \u0014 Saldo Restante \u0014 Saldo Restante",
     "valor": 600,
     "vencimento": "2026-10-27",
     "status": "pago",
@@ -4765,12 +4768,12 @@
     "pagamento": "2026-11-20",
     "ofxId": "6b006c1d-3d46-4702-b225-c96f2263cc69",
     "conciliado": true,
-    "obs": "TransferÃªncia enviada pelo Pix - Erik Henrique De Paula Torres - â€¢â€¢â€¢.477.668-â€¢â€¢ - PICPAY (0380) AgÃªncia: 1 Conta: 67147929-6"
+    "obs": "Transferência enviada pelo Pix - Erik Henrique De Paula Torres - ⬢⬢⬢.477.668-⬢⬢ - PICPAY (0380) Agência: 1 Conta: 67147929-6"
   },
   {
     "id": "mx616i8uxtno6",
     "tipo": "despesa",
-    "descricao": "60 Diass 20% \u0014 Saldo Restante — Saldo Restante — Saldo Restante",
+    "descricao": "60 Diass 20% \u0014 Saldo Restante \u0014 Saldo Restante \u0014 Saldo Restante",
     "valor": 3000,
     "vencimento": "2026-10-27",
     "status": "pago",
@@ -4781,7 +4784,7 @@
     "pagamento": "2026-11-30",
     "ofxId": "6b0e0617-776b-4dd8-88d8-bf1ea42a9ce1",
     "conciliado": true,
-    "obs": "TransferÃªncia enviada pelo Pix - ANA BEATRIZ GOMES DA SILVA - â€¢â€¢â€¢.781.354-â€¢â€¢ - BCO SANTANDER (BRASIL) S.A. (0033) AgÃªncia: 119 Conta: 1099476-5"
+    "obs": "Transferência enviada pelo Pix - ANA BEATRIZ GOMES DA SILVA - ⬢⬢⬢.781.354-⬢⬢ - BCO SANTANDER (BRASIL) S.A. (0033) Agência: 119 Conta: 1099476-5"
   },
   {
     "id": "mx616wvoiqrma",
@@ -4796,13 +4799,13 @@
     "categoria": "outros",
     "ofxId": "6af4ba6a-95ba-4c52-bee3-559f1cfef2b6",
     "conciliado": true,
-    "obs": "TransferÃªncia enviada pelo Pix - BUS SERVICOS DE AGENDAMENTO S A - 17.289.475/0001-42 - CIELO IP S.A. (0362) AgÃªncia: 1 Conta: 4110360005-5",
+    "obs": "Transferência enviada pelo Pix - BUS SERVICOS DE AGENDAMENTO S A - 17.289.475/0001-42 - CIELO IP S.A. (0362) Agência: 1 Conta: 4110360005-5",
     "criadoEm": "2026-12-02"
   },
   {
     "id": "mx61v2y8afis9",
     "tipo": "despesa",
-    "descricao": "60 Diass 20% \u0014 Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante",
+    "descricao": "60 Diass 20% \u0014 Saldo Restante \u0014 Saldo Restante \u0014 Saldo Restante \u0014 Saldo Restante",
     "valor": 400,
     "vencimento": "2026-10-27",
     "status": "pago",
@@ -4813,12 +4816,12 @@
     "pagamento": "2026-11-30",
     "ofxId": "6b0dd500-e2a5-4003-9b67-ef3b7aec1ecf",
     "conciliado": true,
-    "obs": "TransferÃªncia enviada pelo Pix - Erik Henrique De Paula Torres - â€¢â€¢â€¢.477.668-â€¢â€¢ - PICPAY (0380) AgÃªncia: 1 Conta: 67147929-6"
+    "obs": "Transferência enviada pelo Pix - Erik Henrique De Paula Torres - ⬢⬢⬢.477.668-⬢⬢ - PICPAY (0380) Agência: 1 Conta: 67147929-6"
   },
   {
     "id": "mx61vsuleg46o",
     "tipo": "despesa",
-    "descricao": "Entrega Da Obra  — Saldo Restante",
+    "descricao": "Entrega Da Obra  \u0014 Saldo Restante",
     "valor": 12000,
     "vencimento": "2026-10-27",
     "status": "pendente",
@@ -4831,7 +4834,7 @@
   {
     "id": "mx61w58cavpnu",
     "tipo": "despesa",
-    "descricao": "60 Diass 20% \u0014 Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante",
+    "descricao": "60 Diass 20% \u0014 Saldo Restante \u0014 Saldo Restante \u0014 Saldo Restante \u0014 Saldo Restante \u0014 Saldo Restante",
     "valor": 7500,
     "vencimento": "2026-10-27",
     "status": "pendente",
@@ -4852,7 +4855,7 @@
     "categoria": "mao-de-obra",
     "ofxId": "6b0f2aec-3661-4f74-ade0-1ddcc8a4da9a",
     "conciliado": true,
-    "obs": "TransferÃªncia enviada pelo Pix - Robson Luiz Vieira - â€¢â€¢â€¢.088.977-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 548082596-9",
+    "obs": "Transferência enviada pelo Pix - Robson Luiz Vieira - ⬢⬢⬢.088.977-⬢⬢ - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 548082596-9",
     "criadoEm": "2026-12-02"
   },
   {
@@ -4866,7 +4869,7 @@
     "categoria": "adiantamento",
     "ofxId": "6b0f278e-0a18-41a4-86f2-ef4b55419066",
     "conciliado": true,
-    "obs": "TransferÃªncia recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - ASAAS IP S.A. (0461) AgÃªncia: 1 Conta: 4719389-1",
+    "obs": "Transferência recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - ASAAS IP S.A. (0461) Agência: 1 Conta: 4719389-1",
     "criadoEm": "2026-12-02"
   },
   {
@@ -4882,13 +4885,13 @@
     "categoria": "adiantamento",
     "ofxId": "6b0f278e-0a18-41a4-86f2-ef4b55419066",
     "conciliado": true,
-    "obs": "TransferÃªncia recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - ASAAS IP S.A. (0461) AgÃªncia: 1 Conta: 4719389-1",
+    "obs": "Transferência recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - ASAAS IP S.A. (0461) Agência: 1 Conta: 4719389-1",
     "criadoEm": "2026-12-02"
   },
   {
     "id": "mx62357xh4ebb",
     "tipo": "receita",
-    "descricao": "Querencia \u0014 60 DIAS 20%  \u0014 saldo restante \u0014 saldo restante — saldo restante",
+    "descricao": "Querencia \u0014 60 DIAS 20%  \u0014 saldo restante \u0014 saldo restante \u0014 saldo restante",
     "valor": 18200,
     "vencimento": "2026-10-27",
     "status": "pendente",
