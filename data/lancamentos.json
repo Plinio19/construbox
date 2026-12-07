@@ -5054,5 +5054,19 @@
     "conciliado": true,
     "obs": "TransferÃªncia enviada pelo Pix - Village Market - 53.288.648/0001-71 - STONE IP S.A. (0197) AgÃªncia: 1 Conta: 8922111-3",
     "criadoEm": "2026-12-07"
+  },
+  {
+    "id": "mxd75vne3bz3x",
+    "tipo": "despesa",
+    "descricao": "Reembolso +1k De Viagem ",
+    "valor": 3000,
+    "vencimento": "2026-12-03",
+    "pagamento": "2026-12-03",
+    "status": "pago",
+    "categoria": "outros",
+    "ofxId": "6b114242-8832-44fb-9368-672a6973fdf0",
+    "conciliado": true,
+    "obs": "TransferÃªncia enviada pelo Pix - Marli Aparecida dos Santos - â€¢â€¢â€¢.328.178-â€¢â€¢ - BCO C6 S.A. (0336) AgÃªncia: 1 Conta: 29152810-4",
+    "criadoEm": "2026-12-07"
   }
 ]
