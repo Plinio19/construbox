@@ -5024,5 +5024,19 @@
     "categoria": "mao-de-obra",
     "criadoEm": "2026-12-07",
     "conciliado": false
+  },
+  {
+    "id": "mxd756gibxop3",
+    "tipo": "despesa",
+    "descricao": "Viagem 3k E 2k De Reembolso",
+    "valor": 5000,
+    "vencimento": "2026-12-02",
+    "pagamento": "2026-12-02",
+    "status": "pago",
+    "categoria": "outros",
+    "ofxId": "6b1086f5-b902-4340-86ec-75e1e379c32c",
+    "conciliado": true,
+    "obs": "TransferÃªncia recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - STONE IP S.A. (0197) AgÃªncia: 1 Conta: 61834445-1",
+    "criadoEm": "2026-12-07"
   }
 ]
