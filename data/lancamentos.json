@@ -4904,13 +4904,16 @@
     "id": "mxd6qxm8nsqht",
     "tipo": "despesa",
     "descricao": "Mão De Obra Completa — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante",
-    "valor": 11618,
+    "valor": 1000,
     "vencimento": "2026-10-05",
-    "status": "pendente",
+    "status": "pago",
     "categoria": "mao-de-obra",
     "obraId": "muvgdha4idblq",
     "obraNome": "Itaobim",
     "criadoEm": "2026-12-07",
-    "conciliado": false
+    "conciliado": true,
+    "pagamento": "2026-12-04",
+    "ofxId": "6b12ae74-6e4d-4622-9c2a-b0334482987f",
+    "obs": "TransferÃªncia enviada pelo Pix - KAIO NATAN GOMES SOARES - â€¢â€¢â€¢.595.508-â€¢â€¢ - ARQ IP LTDA AgÃªncia: 1 Conta: 178775298560405904-7"
   }
 ]
