@@ -5072,5 +5072,18 @@
     "conciliado": true,
     "obs": "Transferência enviada pelo Pix - Marli Aparecida dos Santos - ⬢⬢⬢.328.178-⬢⬢ - BCO C6 S.A. (0336) Agência: 1 Conta: 29152810-4",
     "criadoEm": "2026-12-07"
+  },
+  {
+    "id": "mxhi41474h9km",
+    "tipo": "receita",
+    "descricao": "Itaobim \u0014 Final 40% — Saldo Restante",
+    "valor": 2000,
+    "vencimento": "2026-11-30",
+    "status": "pendente",
+    "obraId": "muvgdha4idblq",
+    "obraNome": "Itaobim",
+    "categoria": "parcela",
+    "criadoEm": "2026-12-10",
+    "conciliado": false
   }
 ]
