@@ -527,5 +527,54 @@
       }
     ],
     "criadoEm": "2026-12-10"
+  },
+  {
+    "id": "mxhsm4hsp7nxs",
+    "nome": "Caapora",
+    "clienteId": "mrz62fjbnfipo",
+    "clienteNome": "HOTEL IN BOX LTDA",
+    "modeloId": "mruylr4frpjos",
+    "qtdBoxes": 10,
+    "status": "andamento",
+    "valorContrato": 120000,
+    "dataInicio": "2026-12-12",
+    "dataPrevisaoFim": "2027-03-31",
+    "funcionarios": [],
+    "parcelas": [
+      {
+        "id": "mxhrxj7e4eq0a",
+        "descricao": "20% EMTRADA ",
+        "valor": 24000,
+        "vencimento": "2026-12-10"
+      },
+      {
+        "id": "mxhrxk4y069cp",
+        "descricao": "20% MARCO 1 ",
+        "valor": 24000,
+        "vencimento": "2026-12-10"
+      },
+      {
+        "id": "mxhrxkm1hvhzs",
+        "descricao": "20% MARCO 2",
+        "valor": 24000,
+        "vencimento": "2026-12-10"
+      },
+      {
+        "id": "mxhryhptogkj5",
+        "descricao": "40% FINAL",
+        "valor": 48000,
+        "vencimento": "2026-12-10"
+      }
+    ],
+    "despesas": [
+      {
+        "id": "mxhryz4o26su9",
+        "descricao": "Mão de Obra ernandes",
+        "valor": 55000,
+        "vencimento": "2026-12-10",
+        "categoria": "mao-de-obra"
+      }
+    ],
+    "criadoEm": "2026-12-10"
   }
 ]
