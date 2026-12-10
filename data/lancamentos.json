@@ -3224,13 +3224,17 @@
     "id": "muvgcm4iq2mv4",
     "tipo": "receita",
     "descricao": "Itaobim \u0014 Final 40%",
-    "valor": 22000,
+    "valor": 20000,
     "vencimento": "2026-11-30",
-    "status": "vencido",
+    "status": "pago",
     "obraId": "muvgdha4idblq",
     "obraNome": "Itaobim",
     "categoria": "parcela",
-    "criadoEm": "2026-10-06"
+    "criadoEm": "2026-10-06",
+    "pagamento": "2026-12-07",
+    "ofxId": "6b170570-76b7-4014-8d6d-166009d40637",
+    "conciliado": true,
+    "obs": "TransferÃªncia recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - STONE IP S.A. (0197) AgÃªncia: 1 Conta: 61834445-1"
   },
   {
     "id": "muvgd1opgc85g",
@@ -4752,7 +4756,7 @@
     "conciliado": true,
     "pagamento": "2026-12-05",
     "ofxId": "6b148faf-f68b-4a8d-b6ab-4c86e2210844",
-    "obs": "TransferÃªncia enviada pelo Pix - Ricardo Monteiro Menino - â€¢â€¢â€¢.486.778-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 29224805-6"
+    "obs": "Transferência enviada pelo Pix - Ricardo Monteiro Menino - ⬢⬢⬢.486.778-⬢⬢ - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 29224805-6"
   },
   {
     "id": "mx6162ds026tc",
@@ -4845,7 +4849,7 @@
     "conciliado": true,
     "pagamento": "2026-12-03",
     "ofxId": "6b114231-0888-4151-9c32-4a68945e3fed",
-    "obs": "TransferÃªncia enviada pelo Pix - Ernandes Vieira Pereira - â€¢â€¢â€¢.854.163-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 9423015-3"
+    "obs": "Transferência enviada pelo Pix - Ernandes Vieira Pereira - ⬢⬢⬢.854.163-⬢⬢ - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 9423015-3"
   },
   {
     "id": "mx61yki27v2v0",
@@ -4917,7 +4921,7 @@
     "conciliado": true,
     "pagamento": "2026-12-04",
     "ofxId": "6b12ae74-6e4d-4622-9c2a-b0334482987f",
-    "obs": "TransferÃªncia enviada pelo Pix - KAIO NATAN GOMES SOARES - â€¢â€¢â€¢.595.508-â€¢â€¢ - ARQ IP LTDA AgÃªncia: 1 Conta: 178775298560405904-7"
+    "obs": "Transferência enviada pelo Pix - KAIO NATAN GOMES SOARES - ⬢⬢⬢.595.508-⬢⬢ - ARQ IP LTDA Agência: 1 Conta: 178775298560405904-7"
   },
   {
     "id": "mxd6raqccopbz",
@@ -4933,7 +4937,7 @@
     "conciliado": true,
     "pagamento": "2026-12-04",
     "ofxId": "6b12ae5d-728f-4975-8b68-f4145794e656",
-    "obs": "TransferÃªncia enviada pelo Pix - Ricardo Monteiro Menino - â€¢â€¢â€¢.486.778-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 29224805-6"
+    "obs": "Transferência enviada pelo Pix - Ricardo Monteiro Menino - ⬢⬢⬢.486.778-⬢⬢ - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 29224805-6"
   },
   {
     "id": "mxd6rn0xidckx",
@@ -4961,7 +4965,7 @@
     "categoria": "outros",
     "ofxId": "6b11e33f-b80c-4510-8218-de7104090538",
     "conciliado": true,
-    "obs": "TransferÃªncia enviada pelo Pix - Ricardo Monteiro Menino - â€¢â€¢â€¢.486.778-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 29224805-6",
+    "obs": "Transferência enviada pelo Pix - Ricardo Monteiro Menino - ⬢⬢⬢.486.778-⬢⬢ - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 29224805-6",
     "criadoEm": "2026-12-07"
   },
   {
@@ -4977,7 +4981,7 @@
     "categoria": "outros",
     "ofxId": "6b134895-e978-4eb3-b2e8-3cae4d1489e8",
     "conciliado": true,
-    "obs": "TransferÃªncia enviada pelo Pix - Ricardo Monteiro Menino - â€¢â€¢â€¢.486.778-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 29224805-6",
+    "obs": "Transferência enviada pelo Pix - Ricardo Monteiro Menino - ⬢⬢⬢.486.778-⬢⬢ - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 29224805-6",
     "criadoEm": "2026-12-07"
   },
   {
@@ -4993,7 +4997,7 @@
     "categoria": "outros",
     "ofxId": "6b106f43-47c0-49bf-8a70-db85a95b0ac3",
     "conciliado": true,
-    "obs": "TransferÃªncia enviada pelo Pix - Ricardo Monteiro Menino - â€¢â€¢â€¢.486.778-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 29224805-6",
+    "obs": "Transferência enviada pelo Pix - Ricardo Monteiro Menino - ⬢⬢⬢.486.778-⬢⬢ - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 29224805-6",
     "criadoEm": "2026-12-07"
   },
   {
@@ -5009,13 +5013,13 @@
     "categoria": "outros",
     "ofxId": "6b0df39f-ff7b-4692-8d27-9d8433fc62e6",
     "conciliado": true,
-    "obs": "TransferÃªncia enviada pelo Pix - Ricardo Monteiro Menino - â€¢â€¢â€¢.486.778-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 29224805-6",
+    "obs": "Transferência enviada pelo Pix - Ricardo Monteiro Menino - ⬢⬢⬢.486.778-⬢⬢ - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 29224805-6",
     "criadoEm": "2026-12-07"
   },
   {
     "id": "mxd746q5zcue5",
     "tipo": "despesa",
-    "descricao": "60 Diass 20% \u0014 Saldo Restante \u0014 Saldo Restante \u0014 Saldo Restante \u0014 Saldo Restante \u0014 Saldo Restante — Saldo Restante",
+    "descricao": "60 Diass 20% \u0014 Saldo Restante \u0014 Saldo Restante \u0014 Saldo Restante \u0014 Saldo Restante \u0014 Saldo Restante \u0014 Saldo Restante",
     "valor": 5500,
     "vencimento": "2026-10-27",
     "status": "pendente",
@@ -5036,7 +5040,7 @@
     "categoria": "outros",
     "ofxId": "6b1086f5-b902-4340-86ec-75e1e379c32c",
     "conciliado": true,
-    "obs": "TransferÃªncia recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - STONE IP S.A. (0197) AgÃªncia: 1 Conta: 61834445-1",
+    "obs": "Transferência recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - STONE IP S.A. (0197) Agência: 1 Conta: 61834445-1",
     "criadoEm": "2026-12-07"
   },
   {
@@ -5052,7 +5056,7 @@
     "categoria": "outros",
     "ofxId": "6b10f186-8c6f-40d5-814c-cc536b8b6f62",
     "conciliado": true,
-    "obs": "TransferÃªncia enviada pelo Pix - Village Market - 53.288.648/0001-71 - STONE IP S.A. (0197) AgÃªncia: 1 Conta: 8922111-3",
+    "obs": "Transferência enviada pelo Pix - Village Market - 53.288.648/0001-71 - STONE IP S.A. (0197) Agência: 1 Conta: 8922111-3",
     "criadoEm": "2026-12-07"
   },
   {
@@ -5066,7 +5070,7 @@
     "categoria": "outros",
     "ofxId": "6b114242-8832-44fb-9368-672a6973fdf0",
     "conciliado": true,
-    "obs": "TransferÃªncia enviada pelo Pix - Marli Aparecida dos Santos - â€¢â€¢â€¢.328.178-â€¢â€¢ - BCO C6 S.A. (0336) AgÃªncia: 1 Conta: 29152810-4",
+    "obs": "Transferência enviada pelo Pix - Marli Aparecida dos Santos - ⬢⬢⬢.328.178-⬢⬢ - BCO C6 S.A. (0336) Agência: 1 Conta: 29152810-4",
     "criadoEm": "2026-12-07"
   }
 ]
