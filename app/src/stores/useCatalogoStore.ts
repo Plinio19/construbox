@@ -89,7 +89,7 @@ export const useCatalogoStore = create<CatalogoState>((set, get) => ({
     // Atualiza materiais nas etapas
     const etapasAtualizadas = etapasStore.etapas.map(e => ({
       ...e,
-      materiais: e.materiais.map(m =>
+      materiais: (Array.isArray(e.materiais) ? e.materiais : []).map(m =>
         (m.catalogoId === id || m.nome === oldNome)
           ? { ...m, nome: newNome, unidade: newUnidade, catalogoId: id }
           : m,
@@ -101,7 +101,7 @@ export const useCatalogoStore = create<CatalogoState>((set, get) => ({
       ...mo,
       etapas: mo.etapas.map(et => ({
         ...et,
-        materiais: et.materiais.map(m =>
+        materiais: (Array.isArray(et.materiais) ? et.materiais : []).map(m =>
           (m.catalogoId === id || m.nome === oldNome)
             ? { ...m, nome: newNome, unidade: newUnidade, catalogoId: id }
             : m,

@@ -29,7 +29,13 @@ export const useEtapasStore = create<EtapasState>((set, get) => ({
     if (!force && get().loaded) return;
     set({ loading: true, error: null });
     try {
-      const { lista, sha } = await dataService.getCollection<Etapa>(PATH);
+      const { lista: raw, sha } = await dataService.getCollection<Etapa>(PATH);
+      const lista = raw.map(e => ({
+        ...e,
+        materiais:    Array.isArray(e.materiais)    ? e.materiais    : [],
+        checklist:    Array.isArray(e.checklist)    ? e.checklist    : [],
+        dependencias: Array.isArray(e.dependencias) ? e.dependencias : [],
+      }));
       set({ etapas: lista, sha, loading: false, loaded: true });
     } catch (e) {
       set({ error: String(e), loading: false });
