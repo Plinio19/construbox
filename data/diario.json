@@ -1826,5 +1826,17 @@
     "avancos": "Distribuição diária estimada. Aplicação de massa corrida e preparação dos forros. Produção do dia: Continuidade da regularização das superfícies internas.",
     "problemas": "Sem paralisação integral relatada no período. Ocorrências específicas do dia e efetivo não informados. Clima cadastrado como ensolarado, sem aferição.",
     "proximoDia": "Retomar acabamentos após descanso."
+  },
+  {
+    "id": "mxj50hhvfv1am",
+    "criadoEm": "2026-12-11",
+    "data": "2026-11-29",
+    "clima": "ensolarado",
+    "obraId": "mtbsqkui92pnr",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": true,
+    "avancos": "Sem atividades de obra. Descanso semanal da equipe.",
+    "problemas": "Descanso semanal da equipe, conforme informado. Retomar as frentes de acabamento no próximo dia de trabalho. Clima cadastrado como ensolarado, sem aferição.",
+    "motivoImprodutivo": "Descanso semanal da equipe."
   }
 ]
