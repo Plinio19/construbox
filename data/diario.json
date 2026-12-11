@@ -1874,5 +1874,17 @@
     "avancos": "Distribuição diária estimada. Aplicação de massa corrida e lixamento das paredes. Produção do dia: Preparação das paredes para pintura.",
     "problemas": "Sem paralisação integral relatada no período. Ocorrências específicas do dia e efetivo não informados. Clima cadastrado como ensolarado, sem aferição.",
     "proximoDia": "Prosseguir com acabamento interno e externo."
+  },
+  {
+    "id": "mxj5179la1qpx",
+    "criadoEm": "2026-12-11",
+    "data": "2026-12-03",
+    "clima": "ensolarado",
+    "obraId": "mtbsqkui92pnr",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Distribuição diária estimada. Pintura externa e serviços nas calhas. Produção do dia: Continuidade das frentes externas.",
+    "problemas": "Sem paralisação integral relatada no período. Ocorrências específicas do dia e efetivo não informados. Clima cadastrado como ensolarado, sem aferição.",
+    "proximoDia": "Dar continuidade à pintura e aos acabamentos."
   }
 ]
