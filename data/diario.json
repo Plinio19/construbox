@@ -1922,5 +1922,17 @@
     "avancos": "Sem atividades de obra. Descanso semanal da equipe.",
     "problemas": "Descanso semanal da equipe, conforme informado. Retomar as frentes de acabamento no próximo dia de trabalho. Clima cadastrado como ensolarado, sem aferição.",
     "motivoImprodutivo": "Descanso semanal da equipe."
+  },
+  {
+    "id": "mxj51z0qlhby0",
+    "criadoEm": "2026-12-11",
+    "data": "2026-12-07",
+    "clima": "ensolarado",
+    "obraId": "mtbsqkui92pnr",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Distribuição diária estimada. Tratamento de juntas e aplicação de massa corrida. Produção do dia: Continuidade da preparação das superfícies.",
+    "problemas": "Sem paralisação integral relatada no período. Ocorrências específicas do dia e efetivo não informados. Clima cadastrado como ensolarado, sem aferição.",
+    "proximoDia": "Prosseguir com pisos e pintura externa."
   }
 ]
