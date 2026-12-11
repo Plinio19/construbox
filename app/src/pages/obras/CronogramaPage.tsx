@@ -69,38 +69,71 @@ function imprimirOS(obra: Obra, etapa: Etapa, resolve: (catId: string | undefine
 
 function imprimirCronograma(obra: Obra, etapas: Etapa[]) {
   const progresso = calcProgressoObra(etapas);
+
+  const statusLabel: Record<string, string> = {
+    concluida: 'Concluída', em_andamento: 'Em andamento', planejada: 'Planejada', pausada: 'Pausada',
+  };
+
   const linhas = etapas
     .sort((a, b) => (a.ordem || 0) - (b.ordem || 0))
-    .map(e => `
-      <tr>
+    .map(e => {
+      const concluida = e.status === 'concluida' || (e.percentualExecutado || 0) >= 100;
+      const emAndamento = e.status === 'em_andamento' && !concluida;
+      const rowBg = concluida ? 'background:#e6f4ea' : emAndamento ? 'background:#fffbe6' : '';
+      const pct = e.percentualExecutado || 0;
+      const pctColor = concluida ? 'color:#1a7a3a;font-weight:700' : emAndamento ? 'color:#b8860b;font-weight:700' : '';
+      const nomeCell = concluida
+        ? `<span style="color:#1a7a3a">✔</span> ${e.nome}`
+        : e.nome;
+      return `
+      <tr style="${rowBg}">
         <td>${e.codigo || '—'}</td>
-        <td>${e.nome}</td>
+        <td>${nomeCell}</td>
         <td style="text-align:center">${e.categoria || '—'}</td>
         <td style="text-align:center">${e.responsavel || '—'}</td>
-        <td style="text-align:center">${e.status}</td>
-        <td style="text-align:center">${e.percentualExecutado || 0}%</td>
+        <td style="text-align:center">${statusLabel[e.status] || e.status}</td>
+        <td style="text-align:center;${pctColor}">${pct}%</td>
         <td style="text-align:center">${formatarData(e.dataPrevistoInicio)}</td>
         <td style="text-align:center">${formatarData(e.dataPrevistoFim)}</td>
-      </tr>`).join('');
+      </tr>`;
+    }).join('');
+
+  const totalEtapas = etapas.length;
+  const concluidas = etapas.filter(e => e.status === 'concluida' || (e.percentualExecutado || 0) >= 100).length;
 
   const html = `
     <html><head><title>Cronograma — ${obra.nome}</title>
     <style>
       body { font-family: Arial, sans-serif; font-size: 12px; padding: 24px; }
-      h1 { font-size: 18px; } h2 { color: #444; }
+      h1 { font-size: 18px; margin-bottom: 4px; }
+      .sub { color: #555; margin-bottom: 16px; font-size: 12px; }
       table { width: 100%; border-collapse: collapse; margin-top: 16px; }
-      th, td { border: 1px solid #ccc; padding: 5px 7px; }
-      th { background: #f0f0f0; }
-      @media print { button { display: none; } }
+      th { background: #1a3c6e; color: #fff; padding: 7px 8px; text-align: center; font-size: 12px; }
+      td { border: 1px solid #ddd; padding: 5px 7px; }
+      tr:nth-child(even) td { filter: brightness(0.97); }
+      .legenda { margin-top: 14px; display: flex; gap: 20px; font-size: 11px; color: #555; }
+      .leg-item { display: flex; align-items: center; gap: 5px; }
+      .dot { width: 12px; height: 12px; border-radius: 2px; }
+      @media print { button { display: none; } @page { margin: 12mm; } }
     </style></head>
     <body>
-    <button onclick="window.print()" style="margin-bottom:16px;padding:8px 16px;cursor:pointer">🖨️ Imprimir</button>
+    <button onclick="window.print()" style="margin-bottom:16px;padding:7px 18px;cursor:pointer;border:1px solid #ccc;border-radius:4px;font-size:13px">🖨️ Imprimir</button>
     <h1>Cronograma — ${obra.nome}</h1>
-    <p>Cliente: ${obra.clienteNome || '—'} &nbsp;|&nbsp; Progresso geral: ${progresso}% &nbsp;|&nbsp; Status: ${obra.status}</p>
+    <div class="sub">
+      Cliente: ${obra.clienteNome || '—'} &nbsp;|&nbsp;
+      Progresso geral: <strong>${progresso}%</strong> &nbsp;|&nbsp;
+      Status: ${obra.status} &nbsp;|&nbsp;
+      Etapas: <strong>${concluidas}/${totalEtapas} concluídas</strong>
+    </div>
     <table>
-      <thead><tr><th>Cód.</th><th>Etapa</th><th>Categoria</th><th>Responsável</th><th>Status</th><th>% Exec.</th><th>Início Prev.</th><th>Fim Prev.</th></tr></thead>
+      <thead><tr><th>Cód.</th><th style="text-align:left">Etapa</th><th>Categoria</th><th>Responsável</th><th>Status</th><th>% Exec.</th><th>Início Prev.</th><th>Fim Prev.</th></tr></thead>
       <tbody>${linhas}</tbody>
     </table>
+    <div class="legenda">
+      <div class="leg-item"><div class="dot" style="background:#c6e8cc"></div> Concluída (100%)</div>
+      <div class="leg-item"><div class="dot" style="background:#fff3cd"></div> Em andamento</div>
+      <div class="leg-item"><div class="dot" style="background:#fff"></div> Planejada</div>
+    </div>
     </body></html>`;
 
   const w = window.open('', '_blank');
