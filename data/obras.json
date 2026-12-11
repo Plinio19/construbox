@@ -367,22 +367,6 @@
     "criadoEm": "2026-10-27"
   },
   {
-    "id": "mxhrxec5afgb8",
-    "nome": "Caaporã",
-    "clienteId": "mrz62fjbnfipo",
-    "clienteNome": "HOTEL IN BOX LTDA",
-    "modeloId": "mruylr4frpjos",
-    "qtdBoxes": 10,
-    "status": "andamento",
-    "valorContrato": 120000,
-    "dataInicio": "2026-12-12",
-    "dataPrevisaoFim": "2027-03-31",
-    "funcionarios": [],
-    "parcelas": [],
-    "despesas": [],
-    "criadoEm": "2026-12-10"
-  },
-  {
     "id": "mxhrzgsi8ydie",
     "nome": "Caaporã",
     "clienteId": "mrz62fjbnfipo",
