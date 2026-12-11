@@ -301,8 +301,8 @@
       {
         "id": "mxj5n9e17n5c9",
         "nome": "Instalação dos Acabamentos Elétricos",
-        "ordem": 23,
-        "categoria": "instalacoes",
+        "ordem": 24,
+        "categoria": "acabamento",
         "peso": 0,
         "responsavel": "",
         "descricao": "Esta etapa compreende a instalação dos componentes finais do sistema elétrico dos boxes Hotel Inbox, incluindo tomadas, interruptores, placas de acabamento, luminárias e demais dispositivos previstos no projeto.",
