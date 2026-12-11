@@ -252,7 +252,7 @@
     "clienteNome": "HOTEL IN BOX LTDA",
     "modeloId": "mruylr4frpjos",
     "qtdBoxes": 5,
-    "status": "andamento",
+    "status": "concluida",
     "endereco": "Amândio Ventura - BR-116, km 117, Itaobim - MG, 39625-000",
     "valorContrato": 55000,
     "dataInicio": "2026-10-02",
@@ -293,7 +293,8 @@
         "categoria": "mao-de-obra"
       }
     ],
-    "criadoEm": "2026-10-05"
+    "criadoEm": "2026-10-05",
+    "dataFim": "2026-12-11"
   },
   {
     "id": "mvqoexry612dj",
