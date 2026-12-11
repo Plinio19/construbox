@@ -1910,5 +1910,17 @@
     "avancos": "Distribuição diária estimada. Preparação das paredes e acabamento dos forros. Produção do dia: Continuidade dos serviços internos.",
     "problemas": "Sem paralisação integral relatada no período. Ocorrências específicas do dia e efetivo não informados. Clima cadastrado como ensolarado, sem aferição.",
     "proximoDia": "Retomar atividades após descanso."
+  },
+  {
+    "id": "mxj51w8qxsghg",
+    "criadoEm": "2026-12-11",
+    "data": "2026-12-06",
+    "clima": "ensolarado",
+    "obraId": "mtbsqkui92pnr",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": true,
+    "avancos": "Sem atividades de obra. Descanso semanal da equipe.",
+    "problemas": "Descanso semanal da equipe, conforme informado. Retomar as frentes de acabamento no próximo dia de trabalho. Clima cadastrado como ensolarado, sem aferição.",
+    "motivoImprodutivo": "Descanso semanal da equipe."
   }
 ]
