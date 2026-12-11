@@ -1946,5 +1946,17 @@
     "avancos": "Distribuição diária estimada. Assentamento de pisos e pintura externa. Produção do dia: Avanço nas frentes de acabamento interno e externo.",
     "problemas": "Sem paralisação integral relatada no período. Ocorrências específicas do dia e efetivo não informados. Clima cadastrado como ensolarado, sem aferição.",
     "proximoDia": "Continuar preparação das paredes."
+  },
+  {
+    "id": "mxj525093swxn",
+    "criadoEm": "2026-12-11",
+    "data": "2026-12-09",
+    "clima": "ensolarado",
+    "obraId": "mtbsqkui92pnr",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Distribuição diária estimada. Lixamento e preparação das paredes. Produção do dia: Continuidade da preparação para pintura.",
+    "problemas": "Sem paralisação integral relatada no período. Ocorrências específicas do dia e efetivo não informados. Clima cadastrado como ensolarado, sem aferição.",
+    "proximoDia": "Prosseguir com acabamentos internos e externos."
   }
 ]
