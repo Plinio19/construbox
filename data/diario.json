@@ -1814,5 +1814,17 @@
     "avancos": "Distribuição diária estimada. Assentamento de pisos e serviços nas calhas. Produção do dia: Avanço nas frentes de piso e calhas.",
     "problemas": "Sem paralisação integral relatada no período. Ocorrências específicas do dia e efetivo não informados. Clima cadastrado como ensolarado, sem aferição.",
     "proximoDia": "Continuar pisos e serviços externos."
+  },
+  {
+    "id": "mxj5007vkvv6e",
+    "criadoEm": "2026-12-11",
+    "data": "2026-11-28",
+    "clima": "ensolarado",
+    "obraId": "mtbsqkui92pnr",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Distribuição diária estimada. Aplicação de massa corrida e preparação dos forros. Produção do dia: Continuidade da regularização das superfícies internas.",
+    "problemas": "Sem paralisação integral relatada no período. Ocorrências específicas do dia e efetivo não informados. Clima cadastrado como ensolarado, sem aferição.",
+    "proximoDia": "Retomar acabamentos após descanso."
   }
 ]
