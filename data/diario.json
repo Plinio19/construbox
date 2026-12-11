@@ -1802,5 +1802,17 @@
     "avancos": "Distribuição diária estimada. Tratamento de juntas e pintura externa. Produção do dia: Continuidade do acabamento das juntas e da pintura externa.",
     "problemas": "Sem paralisação integral relatada no período. Ocorrências específicas do dia e efetivo não informados. Clima cadastrado como ensolarado, sem aferição.",
     "proximoDia": "Prosseguir com pintura e preparação interna."
+  },
+  {
+    "id": "mxj4zxz8vt9z6",
+    "criadoEm": "2026-12-11",
+    "data": "2026-11-27",
+    "clima": "ensolarado",
+    "obraId": "mtbsqkui92pnr",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Distribuição diária estimada. Assentamento de pisos e serviços nas calhas. Produção do dia: Avanço nas frentes de piso e calhas.",
+    "problemas": "Sem paralisação integral relatada no período. Ocorrências específicas do dia e efetivo não informados. Clima cadastrado como ensolarado, sem aferição.",
+    "proximoDia": "Continuar pisos e serviços externos."
   }
 ]
