@@ -1862,5 +1862,17 @@
     "avancos": "Distribuição diária estimada. Serviços nos forros e tratamento de juntas. Produção do dia: Avanço no acabamento dos tetos e juntas.",
     "problemas": "Sem paralisação integral relatada no período. Ocorrências específicas do dia e efetivo não informados. Clima cadastrado como ensolarado, sem aferição.",
     "proximoDia": "Continuar regularização das superfícies."
+  },
+  {
+    "id": "mxj514m3zmzxs",
+    "criadoEm": "2026-12-11",
+    "data": "2026-12-02",
+    "clima": "ensolarado",
+    "obraId": "mtbsqkui92pnr",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Distribuição diária estimada. Aplicação de massa corrida e lixamento das paredes. Produção do dia: Preparação das paredes para pintura.",
+    "problemas": "Sem paralisação integral relatada no período. Ocorrências específicas do dia e efetivo não informados. Clima cadastrado como ensolarado, sem aferição.",
+    "proximoDia": "Prosseguir com acabamento interno e externo."
   }
 ]
