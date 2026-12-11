@@ -1850,5 +1850,17 @@
     "avancos": "Distribuição diária estimada. Assentamento de pisos e acabamento interno. Produção do dia: Continuidade do revestimento de piso e preparação das superfícies.",
     "problemas": "Sem paralisação integral relatada no período. Ocorrências específicas do dia e efetivo não informados. Clima cadastrado como ensolarado, sem aferição.",
     "proximoDia": "Prosseguir com forros e juntas."
+  },
+  {
+    "id": "mxj511s5yrnpw",
+    "criadoEm": "2026-12-11",
+    "data": "2026-12-01",
+    "clima": "ensolarado",
+    "obraId": "mtbsqkui92pnr",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Distribuição diária estimada. Serviços nos forros e tratamento de juntas. Produção do dia: Avanço no acabamento dos tetos e juntas.",
+    "problemas": "Sem paralisação integral relatada no período. Ocorrências específicas do dia e efetivo não informados. Clima cadastrado como ensolarado, sem aferição.",
+    "proximoDia": "Continuar regularização das superfícies."
   }
 ]
