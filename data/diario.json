@@ -1754,5 +1754,17 @@
     "avancos": "Conforme atualização acumulada da equipe, a obra permaneceu concentrada nos serviços de acabamento interno, instalação dos pisos, preparação das paredes e pintura externa.\n\nTambém foi informada a montagem de duas caixas de disjuntores e a preparação para instalação das tabicas dos banheiros.\n\nProdução do Dia\n\nSituação acumulada até a atualização:\n\n02 caixas de disjuntores montadas;\n\nAssentamento dos pisos em andamento;\n\nPreparação das paredes para pintura em andamento;\n\nPreparação e instalação das tabicas dos banheiros em andamento;\n\nPintura externa ainda em execução.",
     "problemas": "Chuvas prejudicando a continuidade da pintura externa;\n\nMateriais pendentes de entrega;\n\nRisco de atraso na conclusão dos serviços.",
     "proximoDia": "Dar continuidade ao assentamento dos pisos;\n\nAvançar na instalação das tabicas dos banheiros;\n\nFinalizar a preparação das paredes para pintura;\n\nProsseguir com a pintura externa;\n\nAcompanhar a entrega dos materiais necessários às próximas etapas."
+  },
+  {
+    "id": "mxj4z0n1j0vdu",
+    "criadoEm": "2026-12-11",
+    "data": "2026-11-23",
+    "clima": "ensolarado",
+    "obraId": "mtbsqkui92pnr",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Distribuição diária estimada. Tratamento de juntas e aplicação de massa corrida. Produção do dia: Preparação das superfícies internas para acabamento.",
+    "problemas": "Sem paralisação integral relatada no período. Ocorrências específicas do dia e efetivo não informados. Clima cadastrado como ensolarado, sem aferição.",
+    "proximoDia": "Continuar tratamento de juntas e preparação das paredes."
   }
 ]
