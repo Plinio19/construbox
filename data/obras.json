@@ -414,21 +414,5 @@
       }
     ],
     "criadoEm": "2026-12-10"
-  },
-  {
-    "id": "mxhsmoqgoc17y",
-    "nome": "Caapora",
-    "clienteId": "mrz62fjbnfipo",
-    "clienteNome": "HOTEL IN BOX LTDA",
-    "modeloId": "mruylr4frpjos",
-    "qtdBoxes": 10,
-    "status": "orcamento",
-    "valorContrato": 120000,
-    "dataInicio": "2026-12-12",
-    "dataPrevisaoFim": "2027-02-28",
-    "funcionarios": [],
-    "parcelas": [],
-    "despesas": [],
-    "criadoEm": "2026-12-10"
   }
 ]
