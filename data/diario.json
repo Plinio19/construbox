@@ -1790,5 +1790,17 @@
     "avancos": "Distribuição diária estimada. Serviços nas tabicas dos banheiros e preparação dos forros. Produção do dia: Avanço na preparação para recebimento do drywall.",
     "problemas": "Sem paralisação integral relatada no período. Ocorrências específicas do dia e efetivo não informados. Clima cadastrado como ensolarado, sem aferição.",
     "proximoDia": "Continuar serviços de forro e acabamento."
+  },
+  {
+    "id": "mxj4zvdleh3cj",
+    "criadoEm": "2026-12-11",
+    "data": "2026-11-26",
+    "clima": "ensolarado",
+    "obraId": "mtbsqkui92pnr",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Distribuição diária estimada. Tratamento de juntas e pintura externa. Produção do dia: Continuidade do acabamento das juntas e da pintura externa.",
+    "problemas": "Sem paralisação integral relatada no período. Ocorrências específicas do dia e efetivo não informados. Clima cadastrado como ensolarado, sem aferição.",
+    "proximoDia": "Prosseguir com pintura e preparação interna."
   }
 ]
