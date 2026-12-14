@@ -1982,5 +1982,17 @@
     "avancos": "Reconstrução estimada. Conferência das estruturas montadas e início das instalações hidráulicas e elétricas.\n\nProdução do dia: Posicionamento das tubulações e conduítes.",
     "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
     "proximoDia": "Continuidade das instalações hidráulicas iniciais."
+  },
+  {
+    "id": "mxn87w7cyicv6",
+    "criadoEm": "2026-12-14",
+    "data": "2026-11-04",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Reconstrução estimada. Continuidade das instalações hidráulicas iniciais.\n\nProdução do dia: Preparação das passagens e pontos hidráulicos.",
+    "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
+    "proximoDia": "Continuidade da passagem dos conduítes elétricos."
   }
 ]
