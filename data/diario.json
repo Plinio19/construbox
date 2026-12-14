@@ -2246,5 +2246,17 @@
     "avancos": "Reconstrução estimada. Continuidade do piso e início do plaqueamento interno.\n\nProdução do dia: Fixação das placas internas.",
     "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
     "proximoDia": "Plaqueamento interno das paredes."
+  },
+  {
+    "id": "mxn8brwdzv3or",
+    "criadoEm": "2026-12-14",
+    "data": "2026-11-26",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Reconstrução estimada. Plaqueamento interno das paredes.\n\nProdução do dia: Avanço no fechamento interno.",
+    "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
+    "proximoDia": "Continuidade do plaqueamento interno."
   }
 ]
