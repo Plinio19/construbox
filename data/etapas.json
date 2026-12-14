@@ -1701,13 +1701,14 @@
     "descricao": "Esta etapa compreende a montagem, posicionamento, fixação e conexão hidráulica das pias dos banheiros dos boxes Hotel Inbox, incluindo seus componentes e acessórios.",
     "observacoes": "",
     "memorial": "Memorial Técnico – Instalação das Pias\n\nEsta etapa compreende a montagem, posicionamento, fixação e conexão hidráulica das pias dos banheiros dos boxes Hotel Inbox, incluindo seus componentes e acessórios.\n\nA instalação deverá respeitar as dimensões, alturas e posicionamentos estabelecidos no projeto executivo, garantindo estabilidade, vedação, funcionalidade e acabamento adequado.\n\n1. Preparação e Conferência\n\n- Conferência dos pontos de abastecimento de água e esgoto;\n- Verificação das condições do revestimento;\n- Conferência da altura e posição da pia;\n- Verificação dos reforços estruturais destinados à fixação;\n- Inspeção da integridade da pia e dos acessórios;\n- Conferência das condições de acessibilidade nos boxes PCD.\n\n2. Posicionamento e Fixação\n\n- Marcação dos pontos de instalação;\n- Conferência do alinhamento e nivelamento;\n- Instalação dos suportes e elementos de fixação;\n- Posicionamento da pia;\n- Fixação definitiva nos pontos de sustentação previstos;\n- Conferência da estabilidade do conjunto.\n\nA fixação deverá ser realizada em elementos adequados à sustentação das cargas, não sendo permitido utilizar exclusivamente as placas de fechamento quando estas não forem dimensionadas para essa finalidade.\n\n3. Instalação dos Componentes Hidráulicos\n\n- Instalação da torneira;\n- Instalação da válvula de escoamento;\n- Instalação do sifão;\n- Instalação do engate flexível;\n- Conexão ao ponto de abastecimento;\n- Conexão à rede de esgoto;\n- Vedação das conexões.\n\n4. Acabamentos\n\n- Aplicação de selante compatível nos encontros previstos;\n- Acabamento entre a pia e a parede;\n- Remoção dos excessos de vedantes;\n- Limpeza da pia e dos componentes;\n- Proteção contra danos durante os serviços posteriores.\n\n5. Testes e Controle de Qualidade\n\n- Verificação da estabilidade da pia;\n- Conferência do nivelamento;\n- Teste de funcionamento da torneira;\n- Teste de escoamento;\n- Inspeção de vazamentos;\n- Conferência das conexões;\n- Verificação da vedação;\n- Inspeção dos acabamentos;\n- Registro fotográfico.\n\n6. Critério de Conclusão\n\nA etapa somente será considerada concluída após a instalação completa da pia e de seus acessórios, aprovação dos testes hidráulicos, confirmação da estabilidade e ausência de vazamentos.\n\nA conclusão deverá ser registrada individualmente por box no ERP.",
-    "status": "planejada",
+    "status": "em_andamento",
     "peso": 0,
     "percentualExecutado": 0,
     "checklist": [],
     "materiais": [],
     "criadoEm": "2026-12-14",
-    "dependencias": []
+    "dependencias": [],
+    "dataRealInicio": "2026-12-14"
   },
   {
     "id": "mxn8jigfmitys",
