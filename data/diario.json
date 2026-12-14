@@ -2234,5 +2234,17 @@
     "avancos": "Reconstrução estimada. Continuidade do assentamento do piso.\n\nProdução do dia: Ajustes e recortes das peças.",
     "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
     "proximoDia": "Continuidade do piso e início do plaqueamento interno."
+  },
+  {
+    "id": "mxn8bn91eoo84",
+    "criadoEm": "2026-12-14",
+    "data": "2026-11-25",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Reconstrução estimada. Continuidade do piso e início do plaqueamento interno.\n\nProdução do dia: Fixação das placas internas.",
+    "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
+    "proximoDia": "Plaqueamento interno das paredes."
   }
 ]
