@@ -2102,5 +2102,17 @@
     "avancos": "Reconstrução estimada. Preparação das superfícies externas para pintura.\n\nProdução do dia: Revisão das fixações e preparação das superfícies.",
     "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
     "proximoDia": "Início da pintura externa."
+  },
+  {
+    "id": "mxn8a65fuucvb",
+    "criadoEm": "2026-12-14",
+    "data": "2026-11-14",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Reconstrução estimada. Início da pintura externa.\n\nProdução do dia: Aplicação de pintura nas superfícies preparadas.",
+    "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
+    "proximoDia": "Serviços de cobertura, calhas e rufos."
   }
 ]
