@@ -2366,5 +2366,17 @@
     "avancos": "Reconstrução estimada. Impermeabilização dos banheiros.\n\nProdução do dia: Aplicação do sistema impermeabilizante.",
     "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
     "proximoDia": "Assentamento dos revestimentos dos banheiros."
+  },
+  {
+    "id": "mxn8da6nt7pud",
+    "criadoEm": "2026-12-14",
+    "data": "2026-12-06",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": true,
+    "avancos": "Descanso da equipe (hipótese). Sem produção prevista nesta reconstrução.",
+    "problemas": "Possível descanso semanal. Clima provisório. Previsão para o próximo dia de trabalho: Assentamento dos revestimentos dos banheiros.",
+    "motivoImprodutivo": "Possível descanso semanal (reconstrução estimada)."
   }
 ]
