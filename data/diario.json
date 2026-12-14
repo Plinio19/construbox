@@ -2054,5 +2054,17 @@
     "avancos": "Reconstrução estimada. Continuidade da membrana e início do plaqueamento externo.\n\nProdução do dia: Preparação e fixação das placas externas.",
     "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
     "proximoDia": "Plaqueamento externo das paredes laterais."
+  },
+  {
+    "id": "mxn89idrp5bhk",
+    "criadoEm": "2026-12-14",
+    "data": "2026-11-10",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Reconstrução estimada. Plaqueamento externo das paredes laterais.\n\nProdução do dia: Avanço na fixação das placas.",
+    "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
+    "proximoDia": "Plaqueamento externo das paredes traseiras."
   }
 ]
