@@ -2378,5 +2378,17 @@
     "avancos": "Descanso da equipe (hipótese). Sem produção prevista nesta reconstrução.",
     "problemas": "Possível descanso semanal. Clima provisório. Previsão para o próximo dia de trabalho: Assentamento dos revestimentos dos banheiros.",
     "motivoImprodutivo": "Possível descanso semanal (reconstrução estimada)."
+  },
+  {
+    "id": "mxn8detninws7",
+    "criadoEm": "2026-12-14",
+    "data": "2026-12-07",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Reconstrução estimada. Assentamento dos revestimentos dos banheiros.\n\nProdução do dia: Avanço nos revestimentos e ajustes.",
+    "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
+    "proximoDia": "Aplicação de massa corrida e preparação para pintura interna."
   }
 ]
