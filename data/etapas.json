@@ -1786,13 +1786,14 @@
     "descricao": "Esta etapa compreende a instalação dos componentes finais do sistema elétrico dos boxes Hotel Inbox, incluindo tomadas, interruptores, placas de acabamento, luminárias e demais dispositivos previstos no projeto.",
     "observacoes": "",
     "memorial": "Memorial Técnico – Instalação dos Acabamentos Elétricos\n\nEsta etapa compreende a instalação dos componentes finais do sistema elétrico dos boxes Hotel Inbox, incluindo tomadas, interruptores, placas de acabamento, luminárias e demais dispositivos previstos no projeto.\n\nOs serviços deverão ser realizados após a conclusão da passagem da fiação e preparação das caixas elétricas.\n\n1. Preparação e Conferência\n\n- Conferência dos circuitos elétricos;\n- Verificação das caixas instaladas;\n- Identificação dos condutores;\n- Conferência dos pontos de iluminação;\n- Verificação das especificações dos componentes;\n- Desenergização e verificação da ausência de tensão antes dos serviços.\n\n2. Instalação das Tomadas\n\n- Preparação dos condutores;\n- Conexão aos mecanismos;\n- Conferência do aterramento;\n- Fixação dos mecanismos nas caixas;\n- Instalação das placas de acabamento;\n- Conferência do alinhamento.\n\n3. Instalação dos Interruptores\n\n- Identificação dos circuitos de iluminação;\n- Conexão dos mecanismos;\n- Fixação nas caixas;\n- Instalação das placas de acabamento;\n- Conferência do posicionamento.\n\n4. Instalação das Luminárias\n\n- Conferência dos pontos de iluminação;\n- Instalação dos painéis LED e demais luminárias;\n- Execução das conexões elétricas;\n- Fixação dos equipamentos;\n- Conferência do alinhamento;\n- Verificação do acabamento junto ao forro.\n\n5. Conferência do Quadro Elétrico\n\n- Verificação dos dispositivos de proteção previstos;\n- Conferência da identificação dos circuitos;\n- Inspeção das conexões;\n- Conferência do fechamento e acabamento do quadro;\n- Verificação das condições de aterramento.\n\n6. Testes de Funcionamento\n\n- Teste das tomadas;\n- Teste dos interruptores;\n- Teste das luminárias;\n- Conferência das tensões;\n- Verificação da continuidade dos condutores de proteção;\n- Teste dos dispositivos de proteção aplicáveis;\n- Verificação da segurança das instalações.\n\n7. Controle de Qualidade\n\n- Tomadas instaladas e funcionando;\n- Interruptores instalados e funcionando;\n- Luminárias instaladas e funcionando;\n- Placas de acabamento alinhadas;\n- Circuitos identificados;\n- Ausência de condutores expostos;\n- Dispositivos de proteção conferidos;\n- Ausência de danos à pintura;\n- Registro fotográfico.\n\n8. Critério de Conclusão\n\nA etapa será considerada concluída após a instalação de todos os componentes elétricos previstos e aprovação dos testes pertinentes por profissional qualificado.\n\nTodas as instalações deverão apresentar condições adequadas de funcionamento e segurança.",
-    "status": "planejada",
+    "status": "em_andamento",
     "peso": 0,
     "percentualExecutado": 0,
     "checklist": [],
     "materiais": [],
     "criadoEm": "2026-12-14",
-    "dependencias": []
+    "dependencias": [],
+    "dataRealInicio": "2026-12-14"
   },
   {
     "id": "mxn8jigftunpf",
