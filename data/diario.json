@@ -2078,5 +2078,17 @@
     "avancos": "Reconstrução estimada. Plaqueamento externo das paredes traseiras.\n\nProdução do dia: Continuidade do fechamento externo.",
     "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
     "proximoDia": "Plaqueamento das fachadas."
+  },
+  {
+    "id": "mxn89xn1d8uoq",
+    "criadoEm": "2026-12-14",
+    "data": "2026-11-12",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Reconstrução estimada. Plaqueamento das fachadas.\n\nProdução do dia: Ajustes e fixações das placas.",
+    "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
+    "proximoDia": "Preparação das superfícies externas para pintura."
   }
 ]
