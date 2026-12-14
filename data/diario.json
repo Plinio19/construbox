@@ -2294,5 +2294,17 @@
     "avancos": "Descanso da equipe (hipótese). Sem produção prevista nesta reconstrução.",
     "problemas": "Possível descanso semanal. Clima provisório. Previsão para o próximo dia de trabalho: Instalação do forro.",
     "motivoImprodutivo": "Possível descanso semanal (reconstrução estimada)."
+  },
+  {
+    "id": "mxn8cfk9mgmqh",
+    "criadoEm": "2026-12-14",
+    "data": "2026-11-30",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Reconstrução estimada. Instalação do forro.\n\nProdução do dia: Fixação das placas e ajustes.",
+    "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
+    "proximoDia": "Continuidade dos forros e início do tratamento de juntas."
   }
 ]
