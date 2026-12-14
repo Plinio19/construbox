@@ -2174,5 +2174,17 @@
     "avancos": "Reconstrução estimada. Continuidade dos batentes e início do isolamento.\n\nProdução do dia: Preparação das cavidades das paredes.",
     "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
     "proximoDia": "Instalação do isolamento termoacústico."
+  },
+  {
+    "id": "mxn8b2bpuw5co",
+    "criadoEm": "2026-12-14",
+    "data": "2026-11-20",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Reconstrução estimada. Instalação do isolamento termoacústico.\n\nProdução do dia: Preenchimento das cavidades.",
+    "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
+    "proximoDia": "Continuidade do isolamento e preparação do piso."
   }
 ]
