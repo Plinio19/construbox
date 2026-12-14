@@ -2306,5 +2306,17 @@
     "avancos": "Reconstrução estimada. Instalação do forro.\n\nProdução do dia: Fixação das placas e ajustes.",
     "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
     "proximoDia": "Continuidade dos forros e início do tratamento de juntas."
+  },
+  {
+    "id": "mxn8cjez35pql",
+    "criadoEm": "2026-12-14",
+    "data": "2026-12-01",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Reconstrução estimada. Continuidade dos forros e início do tratamento de juntas.\n\nProdução do dia: Preparação das juntas e fixações.",
+    "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
+    "proximoDia": "Tratamento de juntas das placas internas."
   }
 ]
