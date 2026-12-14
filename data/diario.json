@@ -2318,5 +2318,17 @@
     "avancos": "Reconstrução estimada. Continuidade dos forros e início do tratamento de juntas.\n\nProdução do dia: Preparação das juntas e fixações.",
     "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
     "proximoDia": "Tratamento de juntas das placas internas."
+  },
+  {
+    "id": "mxn8cna8i2zh0",
+    "criadoEm": "2026-12-14",
+    "data": "2026-12-02",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Reconstrução estimada. Tratamento de juntas das placas internas.\n\nProdução do dia: Aplicação de fitas e massas.",
+    "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
+    "proximoDia": "Continuidade do tratamento de juntas."
   }
 ]
