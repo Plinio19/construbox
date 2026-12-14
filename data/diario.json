@@ -2438,5 +2438,17 @@
     "avancos": "Reconstrução estimada. Pintura interna e preparação para instalação dos vasos sanitários.\n\nProdução do dia: Organização dos pontos sanitários.",
     "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
     "proximoDia": "Instalação de vasos sanitários e preparação das pias."
+  },
+  {
+    "id": "mxn8dzpz3exzd",
+    "criadoEm": "2026-12-14",
+    "data": "2026-12-12",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Reconstrução estimada. Instalação de vasos sanitários e preparação das pias.\n\nProdução do dia: Avanço na montagem das louças e pintura interna.",
+    "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
+    "proximoDia": "Continuidade da pintura interna, vasos sanitários, pias e acabamentos."
   }
 ]
