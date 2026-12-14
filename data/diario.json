@@ -2210,5 +2210,17 @@
     "avancos": "Descanso da equipe (hipótese). Sem produção prevista nesta reconstrução.",
     "problemas": "Possível descanso semanal. Clima provisório. Previsão para o próximo dia de trabalho: Início do assentamento do piso final.",
     "motivoImprodutivo": "Possível descanso semanal (reconstrução estimada)."
+  },
+  {
+    "id": "mxn8bepzac8do",
+    "criadoEm": "2026-12-14",
+    "data": "2026-11-23",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Reconstrução estimada. Início do assentamento do piso final.\n\nProdução do dia: Distribuição e assentamento das peças.",
+    "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
+    "proximoDia": "Continuidade do assentamento do piso."
   }
 ]
