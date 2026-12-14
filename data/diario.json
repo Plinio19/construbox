@@ -2222,5 +2222,17 @@
     "avancos": "Reconstrução estimada. Início do assentamento do piso final.\n\nProdução do dia: Distribuição e assentamento das peças.",
     "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
     "proximoDia": "Continuidade do assentamento do piso."
+  },
+  {
+    "id": "mxn8bikjof065",
+    "criadoEm": "2026-12-14",
+    "data": "2026-11-24",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Reconstrução estimada. Continuidade do assentamento do piso.\n\nProdução do dia: Ajustes e recortes das peças.",
+    "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
+    "proximoDia": "Continuidade do piso e início do plaqueamento interno."
   }
 ]
