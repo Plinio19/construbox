@@ -2342,5 +2342,17 @@
     "avancos": "Reconstrução estimada. Continuidade do tratamento de juntas.\n\nProdução do dia: Regularização e preparação das superfícies.",
     "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
     "proximoDia": "Tratamento de juntas e preparação dos banheiros."
+  },
+  {
+    "id": "mxn8cvso4sk8u",
+    "criadoEm": "2026-12-14",
+    "data": "2026-12-04",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Reconstrução estimada. Tratamento de juntas e preparação dos banheiros.\n\nProdução do dia: Preparação das áreas para impermeabilização.",
+    "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
+    "proximoDia": "Impermeabilização dos banheiros."
   }
 ]
