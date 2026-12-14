@@ -2123,9 +2123,9 @@
     "obraId": "mvqoexry612dj",
     "responsavel": "Plinio de Paula",
     "improdutivo": true,
-    "avancos": "Descanso da equipe (hipótese). Sem produção prevista nesta reconstrução.",
-    "problemas": "Possível descanso semanal. Clima provisório. Previsão para o próximo dia de trabalho: Serviços de cobertura, calhas e rufos.",
-    "motivoImprodutivo": "Possível descanso semanal (reconstrução estimada)."
+    "avancos": "A equipe trabalhou até as 12h e iniciou o descanso semanal após esse horário.",
+    "problemas": "Clima provisório. Previsão para o próximo dia de trabalho: Serviços de cobertura, calhas e rufos.",
+    "motivoImprodutivo": "Descanso semanal após as 12h."
   },
   {
     "id": "mxn8aepe8pb05",
