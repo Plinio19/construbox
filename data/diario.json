@@ -2030,5 +2030,17 @@
     "avancos": "Reconstrução estimada. Instalação da membrana hidrofugável.\n\nProdução do dia: Fixação e sobreposição da membrana.",
     "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
     "proximoDia": "Continuidade da membrana e início do plaqueamento externo."
+  },
+  {
+    "id": "mxn8994xn6sxm",
+    "criadoEm": "2026-12-14",
+    "data": "2026-11-08",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": true,
+    "avancos": "Descanso da equipe (hipótese). Sem produção prevista nesta reconstrução.",
+    "problemas": "Possível descanso semanal. Clima provisório. Previsão para o próximo dia de trabalho: Continuidade da membrana e início do plaqueamento externo.",
+    "motivoImprodutivo": "Possível descanso semanal (reconstrução estimada)."
   }
 ]
