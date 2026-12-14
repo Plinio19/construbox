@@ -2462,5 +2462,17 @@
     "avancos": "Descanso da equipe (hipótese). Sem produção prevista nesta reconstrução.",
     "problemas": "Possível descanso semanal. Clima provisório. Previsão para o próximo dia de trabalho: Continuidade da pintura interna, vasos sanitários, pias e acabamentos.",
     "motivoImprodutivo": "Possível descanso semanal (reconstrução estimada)."
+  },
+  {
+    "id": "mxn8ed74vupah",
+    "criadoEm": "2026-12-14",
+    "data": "2026-12-14",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Pintura interna em andamento.\n\nProdução do dia: Previsão de executar a pintura interna em 4 boxes hoje. Após essa frente, deverão restar 6 boxes para pintura interna. Etapa em andamento.",
+    "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
+    "proximoDia": "Dar continuidade à pintura interna nos 6 boxes que deverão restar após a execução prevista para 14/12."
   }
 ]
