@@ -1850,13 +1850,14 @@
     "descricao": "Esta etapa compreende a instalação dos chuveiros, acabamentos dos registros e demais componentes hidráulicos destinados à utilização da área de banho dos boxes Hotel Inbox.",
     "observacoes": "",
     "memorial": "Memorial Técnico – Instalação dos Chuveiros e Acabamentos dos Registros\n\nEsta etapa compreende a instalação dos chuveiros, acabamentos dos registros e demais componentes hidráulicos destinados à utilização da área de banho dos boxes Hotel Inbox.\n\n1. Preparação e Conferência\n\n- Conferência dos pontos hidráulicos;\n- Verificação da posição dos registros;\n- Inspeção das conexões;\n- Conferência da altura do chuveiro;\n- Verificação da integridade dos revestimentos;\n- Conferência dos equipamentos fornecidos;\n- Verificação da infraestrutura elétrica, quando aplicável.\n\n2. Instalação dos Chuveiros\n\n- Preparação das conexões hidráulicas;\n- Aplicação dos materiais de vedação adequados;\n- Instalação do braço ou suporte do chuveiro;\n- Fixação do equipamento;\n- Conferência do posicionamento;\n- Execução das conexões elétricas, quando aplicável, por profissional qualificado.\n\n3. Instalação dos Acabamentos dos Registros\n\n- Conferência dos modelos;\n- Instalação das canoplas;\n- Instalação dos mecanismos de acionamento;\n- Ajuste dos componentes;\n- Conferência do alinhamento;\n- Verificação da abertura e fechamento.\n\n4. Testes de Funcionamento\n\n- Abertura do abastecimento;\n- Teste de vazão;\n- Verificação de vazamentos;\n- Teste de funcionamento dos registros;\n- Verificação da distribuição da água;\n- Teste de aquecimento, quando aplicável;\n- Conferência do escoamento da água pelo ralo.\n\n5. Controle de Qualidade\n\n- Chuveiro corretamente instalado;\n- Conexões sem vazamentos;\n- Registros funcionando;\n- Acabamentos instalados;\n- Vazão adequada;\n- Escoamento aprovado;\n- Ausência de danos ao revestimento;\n- Segurança elétrica conferida, quando aplicável;\n- Registro fotográfico.\n\n6. Critério de Conclusão\n\nA etapa somente será considerada concluída após a instalação completa dos equipamentos, aprovação dos testes hidráulicos e elétricos aplicáveis e verificação dos acabamentos.",
-    "status": "planejada",
+    "status": "em_andamento",
     "peso": 0,
     "percentualExecutado": 0,
     "checklist": [],
     "materiais": [],
     "criadoEm": "2026-12-14",
-    "dependencias": []
+    "dependencias": [],
+    "dataRealInicio": "2026-12-14"
   },
   {
     "id": "mxn8jigfy7omd",
