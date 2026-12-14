@@ -2042,5 +2042,17 @@
     "avancos": "Descanso da equipe (hipótese). Sem produção prevista nesta reconstrução.",
     "problemas": "Possível descanso semanal. Clima provisório. Previsão para o próximo dia de trabalho: Continuidade da membrana e início do plaqueamento externo.",
     "motivoImprodutivo": "Possível descanso semanal (reconstrução estimada)."
+  },
+  {
+    "id": "mxn89dpc3a454",
+    "criadoEm": "2026-12-14",
+    "data": "2026-11-09",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Reconstrução estimada. Continuidade da membrana e início do plaqueamento externo.\n\nProdução do dia: Preparação e fixação das placas externas.",
+    "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
+    "proximoDia": "Plaqueamento externo das paredes laterais."
   }
 ]
