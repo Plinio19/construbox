@@ -2090,5 +2090,17 @@
     "avancos": "Reconstrução estimada. Plaqueamento das fachadas.\n\nProdução do dia: Ajustes e fixações das placas.",
     "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
     "proximoDia": "Preparação das superfícies externas para pintura."
+  },
+  {
+    "id": "mxn8a2buprwli",
+    "criadoEm": "2026-12-14",
+    "data": "2026-11-13",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Reconstrução estimada. Preparação das superfícies externas para pintura.\n\nProdução do dia: Revisão das fixações e preparação das superfícies.",
+    "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
+    "proximoDia": "Início da pintura externa."
   }
 ]
