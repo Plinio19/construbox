@@ -2282,5 +2282,17 @@
     "avancos": "Reconstrução estimada. Preparação das tabicas e continuidade do plaqueamento.\n\nProdução do dia: Posicionamento dos perfis do forro.",
     "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
     "proximoDia": "Instalação do forro."
+  },
+  {
+    "id": "mxn8cb13q1mtr",
+    "criadoEm": "2026-12-14",
+    "data": "2026-11-29",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": true,
+    "avancos": "Descanso da equipe (hipótese). Sem produção prevista nesta reconstrução.",
+    "problemas": "Possível descanso semanal. Clima provisório. Previsão para o próximo dia de trabalho: Instalação do forro.",
+    "motivoImprodutivo": "Possível descanso semanal (reconstrução estimada)."
   }
 ]
