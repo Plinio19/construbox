@@ -1970,5 +1970,17 @@
     "avancos": "Distribuição diária estimada. Continuidade dos acabamentos internos e externos. Produção do dia: Avanço nas frentes de acabamento em execução.",
     "problemas": "Sem paralisação integral relatada no período. Ocorrências específicas do dia e efetivo não informados. Clima cadastrado como ensolarado, sem aferição.",
     "proximoDia": "Dar continuidade aos serviços remanescentes e conferir pendências."
+  },
+  {
+    "id": "mxn879o6eiazx",
+    "criadoEm": "2026-12-14",
+    "data": "2026-11-03",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Reconstrução estimada. Conferência das estruturas montadas e início das instalações hidráulicas e elétricas.\n\nProdução do dia: Posicionamento das tubulações e conduítes.",
+    "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
+    "proximoDia": "Continuidade das instalações hidráulicas iniciais."
   }
 ]
