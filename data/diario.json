@@ -2198,5 +2198,17 @@
     "avancos": "Reconstrução estimada. Continuidade do isolamento e preparação do piso.\n\nProdução do dia: Preparação das superfícies para assentamento.",
     "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
     "proximoDia": "Início do assentamento do piso final."
+  },
+  {
+    "id": "mxn8bavt35wdt",
+    "criadoEm": "2026-12-14",
+    "data": "2026-11-22",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": true,
+    "avancos": "Descanso da equipe (hipótese). Sem produção prevista nesta reconstrução.",
+    "problemas": "Possível descanso semanal. Clima provisório. Previsão para o próximo dia de trabalho: Início do assentamento do piso final.",
+    "motivoImprodutivo": "Possível descanso semanal (reconstrução estimada)."
   }
 ]
