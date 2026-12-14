@@ -2414,5 +2414,17 @@
     "avancos": "Reconstrução estimada. Pintura interna e serviços nas caixas elétricas.\n\nProdução do dia: Preparação dos pontos e aplicação de pintura.",
     "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
     "proximoDia": "Continuidade da pintura interna e passagem da fiação."
+  },
+  {
+    "id": "mxn8ds0lmpbva",
+    "criadoEm": "2026-12-14",
+    "data": "2026-12-10",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Reconstrução estimada. Continuidade da pintura interna e passagem da fiação.\n\nProdução do dia: Avanço nas instalações e acabamento das paredes.",
+    "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
+    "proximoDia": "Pintura interna e preparação para instalação dos vasos sanitários."
   }
 ]
