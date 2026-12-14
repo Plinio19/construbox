@@ -2126,5 +2126,17 @@
     "avancos": "Descanso da equipe (hipótese). Sem produção prevista nesta reconstrução.",
     "problemas": "Possível descanso semanal. Clima provisório. Previsão para o próximo dia de trabalho: Serviços de cobertura, calhas e rufos.",
     "motivoImprodutivo": "Possível descanso semanal (reconstrução estimada)."
+  },
+  {
+    "id": "mxn8aepe8pb05",
+    "criadoEm": "2026-12-14",
+    "data": "2026-11-16",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Reconstrução estimada. Serviços de cobertura, calhas e rufos.\n\nProdução do dia: Posicionamento e fixação dos componentes.",
+    "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
+    "proximoDia": "Continuidade dos serviços de calhas e rufos."
   }
 ]
