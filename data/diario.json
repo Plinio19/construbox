@@ -2150,5 +2150,17 @@
     "avancos": "Reconstrução estimada. Continuidade dos serviços de calhas e rufos.\n\nProdução do dia: Ajustes de encaixes e arremates.",
     "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
     "proximoDia": "Instalação de batentes e reforços."
+  },
+  {
+    "id": "mxn8an746oqb1",
+    "criadoEm": "2026-12-14",
+    "data": "2026-11-18",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Reconstrução estimada. Instalação de batentes e reforços.\n\nProdução do dia: Preparação dos vãos e fixações.",
+    "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
+    "proximoDia": "Continuidade dos batentes e início do isolamento."
   }
 ]
