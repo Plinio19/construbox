@@ -2330,5 +2330,17 @@
     "avancos": "Reconstrução estimada. Tratamento de juntas das placas internas.\n\nProdução do dia: Aplicação de fitas e massas.",
     "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
     "proximoDia": "Continuidade do tratamento de juntas."
+  },
+  {
+    "id": "mxn8cr4wwsu40",
+    "criadoEm": "2026-12-14",
+    "data": "2026-12-03",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Reconstrução estimada. Continuidade do tratamento de juntas.\n\nProdução do dia: Regularização e preparação das superfícies.",
+    "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
+    "proximoDia": "Tratamento de juntas e preparação dos banheiros."
   }
 ]
