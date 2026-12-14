@@ -2402,5 +2402,17 @@
     "avancos": "Reconstrução estimada. Aplicação de massa corrida e preparação para pintura interna.\n\nProdução do dia: Regularização das paredes e lixamento.",
     "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
     "proximoDia": "Pintura interna e serviços nas caixas elétricas."
+  },
+  {
+    "id": "mxn8do4wfgkv1",
+    "criadoEm": "2026-12-14",
+    "data": "2026-12-09",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Reconstrução estimada. Pintura interna e serviços nas caixas elétricas.\n\nProdução do dia: Preparação dos pontos e aplicação de pintura.",
+    "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
+    "proximoDia": "Continuidade da pintura interna e passagem da fiação."
   }
 ]
