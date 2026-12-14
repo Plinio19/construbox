@@ -2162,5 +2162,17 @@
     "avancos": "Reconstrução estimada. Instalação de batentes e reforços.\n\nProdução do dia: Preparação dos vãos e fixações.",
     "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
     "proximoDia": "Continuidade dos batentes e início do isolamento."
+  },
+  {
+    "id": "mxn8ar2tkj764",
+    "criadoEm": "2026-12-14",
+    "data": "2026-11-19",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Reconstrução estimada. Continuidade dos batentes e início do isolamento.\n\nProdução do dia: Preparação das cavidades das paredes.",
+    "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
+    "proximoDia": "Instalação do isolamento termoacústico."
   }
 ]
