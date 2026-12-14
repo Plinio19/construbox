@@ -2270,5 +2270,17 @@
     "avancos": "Reconstrução estimada. Continuidade do plaqueamento interno.\n\nProdução do dia: Fechamento das divisórias e ajustes.",
     "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
     "proximoDia": "Preparação das tabicas e continuidade do plaqueamento."
+  },
+  {
+    "id": "mxn8c6aeunkjh",
+    "criadoEm": "2026-12-14",
+    "data": "2026-11-28",
+    "clima": "ensolarado",
+    "obraId": "mvqoexry612dj",
+    "responsavel": "Plinio de Paula",
+    "improdutivo": false,
+    "avancos": "Reconstrução estimada. Preparação das tabicas e continuidade do plaqueamento.\n\nProdução do dia: Posicionamento dos perfis do forro.",
+    "problemas": "Ocorrências específicas do dia não informadas. Clima ensolarado provisório.",
+    "proximoDia": "Instalação do forro."
   }
 ]
