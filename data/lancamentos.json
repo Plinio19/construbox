@@ -5974,14 +5974,17 @@
     "id": "mxxs1ryoe9v5a",
     "tipo": "despesa",
     "descricao": "Mão De Obra Chave Na Mão — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante",
-    "valor": 13500,
+    "valor": 500,
     "vencimento": "2026-08-27",
-    "status": "pendente",
+    "status": "pago",
     "obraId": "mtbsqkui92pnr",
     "obraNome": "IBIRAÇU",
     "categoria": "mao-de-obra",
     "criadoEm": "2026-12-21",
-    "conciliado": false
+    "conciliado": true,
+    "pagamento": "2026-12-15",
+    "ofxId": "6b21f65c-250d-4f3f-ad47-517af0074b27",
+    "obs": "TransferÃªncia enviada pelo Pix - MARCOS DE ANDRADE XA - 42.515.525/0001-00 - BANCO INTER (0077) AgÃªncia: 1 Conta: 51370697-6"
   },
   {
     "id": "mxxs4h40p8tlb",
