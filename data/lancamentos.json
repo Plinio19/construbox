@@ -5591,5 +5591,21 @@
     "conciliado": true,
     "obs": "TransferÃªncia enviada pelo Pix - FABIO DE ANDRADE - â€¢â€¢â€¢.982.238-â€¢â€¢ - PICPAY (0380) AgÃªncia: 1 Conta: 125937362-2",
     "criadoEm": "2026-12-21"
+  },
+  {
+    "id": "mxxqxnd72t4k0",
+    "tipo": "despesa",
+    "descricao": "Refrigerante Itaobim",
+    "valor": 852.5,
+    "vencimento": "2026-12-08",
+    "pagamento": "2026-12-08",
+    "status": "pago",
+    "obraId": "muvgdha4idblq",
+    "obraNome": "Itaobim",
+    "categoria": "outros",
+    "ofxId": "6b189411-e69c-4bf9-ae9f-486bb743fd62",
+    "conciliado": true,
+    "obs": "TransferÃªncia enviada pelo Pix - 68 031 748 BRUNA KALINE SANTOS SILVA - 68.031.748/0001-95 - CC CREDIVALE LTDA. - SICOOB CREDIVALE AgÃªncia: 3053 Conta: 67465-6",
+    "criadoEm": "2026-12-21"
   }
 ]
