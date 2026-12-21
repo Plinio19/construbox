@@ -5723,13 +5723,17 @@
     "descricao": "Caapora \u0014 20% EMTRADA ",
     "valor": 24000,
     "vencimento": "2026-12-10",
-    "status": "pendente",
+    "status": "pago",
     "categoria": "parcela",
     "obraId": "mxhsm4hsp7nxs",
     "obraNome": "Caapora",
     "clienteId": "mrz62fjbnfipo",
     "clienteNome": "HOTEL IN BOX LTDA",
-    "criadoEm": "2026-12-21"
+    "criadoEm": "2026-12-21",
+    "pagamento": "2026-12-10",
+    "ofxId": "6b1ad0e0-ed7b-4ca9-860c-52b677c50f2e",
+    "conciliado": true,
+    "obs": "TransferÃªncia recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - STONE IP S.A. (0197) AgÃªncia: 1 Conta: 61834445-1"
   },
   {
     "id": "mxhrxk4y069cp",
