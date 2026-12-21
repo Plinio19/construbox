@@ -6094,5 +6094,19 @@
     "conciliado": true,
     "obs": "TransferÃªncia enviada pelo Pix - Ricardo Monteiro Menino - â€¢â€¢â€¢.486.778-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 29224805-6",
     "criadoEm": "2026-12-21"
+  },
+  {
+    "id": "mxxsc3xqpd2nc",
+    "tipo": "despesa",
+    "descricao": "Pedreiro Linhares",
+    "valor": 1000,
+    "vencimento": "2026-12-11",
+    "pagamento": "2026-12-11",
+    "status": "pago",
+    "categoria": "outros",
+    "ofxId": "6b1bf01e-2162-4fe4-92fb-c736ca5aab0c",
+    "conciliado": true,
+    "obs": "TransferÃªncia enviada pelo Pix - Robson Luiz Vieira - â€¢â€¢â€¢.088.977-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 548082596-9",
+    "criadoEm": "2026-12-21"
   }
 ]
