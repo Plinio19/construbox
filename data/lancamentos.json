@@ -5148,5 +5148,19 @@
     "conciliado": true,
     "obs": "TransferÃªncia enviada pelo Pix - Deusmarques Pinto Fernandes - â€¢â€¢â€¢.062.426-â€¢â€¢ - MERCADO PAGO IP LTDA. (0323) AgÃªncia: 1 Conta: 3539416669-0",
     "criadoEm": "2026-12-21"
+  },
+  {
+    "id": "mxxpzsmzuzald",
+    "tipo": "despesa",
+    "descricao": "Transferãªncia Enviada Pelo Pix - Materiais De Construã‡ãƒo E Pre-moldados J & S",
+    "valor": 96,
+    "vencimento": "2026-11-16",
+    "pagamento": "2026-11-16",
+    "status": "pago",
+    "categoria": "reembolso",
+    "ofxId": "6afb3bba-727f-4113-bb44-25dbfe9fa33e",
+    "conciliado": true,
+    "obs": "TransferÃªncia enviada pelo Pix - MATERIAIS DE CONSTRUÃ‡ÃƒO E PRE-MOLDADOS J & S LTDA - 17.200.228/0001-28 - CC CREDIVALE LTDA. - SICOOB CREDIVALE AgÃªncia: 3053 Conta: 15197-1",
+    "criadoEm": "2026-12-21"
   }
 ]
