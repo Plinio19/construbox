@@ -5446,5 +5446,19 @@
     "conciliado": true,
     "obs": "TransferÃªncia enviada pelo Pix - IANNY DIAS SILVA - â€¢â€¢â€¢.539.646-â€¢â€¢ - CAIXA ECONOMICA FEDERAL (0104) AgÃªncia: 1740 Conta: 1288000000767442991-2",
     "criadoEm": "2026-12-21"
+  },
+  {
+    "id": "mxxq5mean75cj",
+    "tipo": "despesa",
+    "descricao": "Transferãªncia Enviada Pelo Pix - Deusmarques Pinto Fernandes - Â€¢â€¢â€¢.062.42",
+    "valor": 100,
+    "vencimento": "2026-12-09",
+    "pagamento": "2026-12-09",
+    "status": "pago",
+    "categoria": "reembolso",
+    "ofxId": "6b196289-502f-4055-a6df-d452d2a572d1",
+    "conciliado": true,
+    "obs": "TransferÃªncia enviada pelo Pix - Deusmarques Pinto Fernandes - â€¢â€¢â€¢.062.426-â€¢â€¢ - MERCADO PAGO IP LTDA. (0323) AgÃªncia: 1 Conta: 3539416669-0",
+    "criadoEm": "2026-12-21"
   }
 ]
