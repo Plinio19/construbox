@@ -5621,5 +5621,19 @@
     "conciliado": true,
     "obs": "TransferÃªncia recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - ASAAS IP S.A. (0461) AgÃªncia: 1 Conta: 4719389-1",
     "criadoEm": "2026-12-21"
+  },
+  {
+    "id": "mxxr01zyup610",
+    "tipo": "despesa",
+    "descricao": "Transferãªncia Enviada Pelo Pix - Marli Aparecida Dos Santos - Â€¢â€¢â€¢.328.178",
+    "valor": 2500,
+    "vencimento": "2026-12-10",
+    "pagamento": "2026-12-10",
+    "status": "pago",
+    "categoria": "reembolso",
+    "ofxId": "6b1aae17-a272-4b51-9fea-60ea15bbf3e1",
+    "conciliado": true,
+    "obs": "TransferÃªncia enviada pelo Pix - Marli Aparecida dos Santos - â€¢â€¢â€¢.328.178-â€¢â€¢ - BCO C6 S.A. (0336) AgÃªncia: 1 Conta: 29152810-4",
+    "criadoEm": "2026-12-21"
   }
 ]
