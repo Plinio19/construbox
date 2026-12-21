@@ -5860,14 +5860,17 @@
     "id": "mxxrxa4g8od7i",
     "tipo": "despesa",
     "descricao": "Entrega Da Obra  \u0014 Saldo Restante — Saldo Restante",
-    "valor": 6000,
+    "valor": 3770,
     "vencimento": "2026-10-27",
-    "status": "pendente",
+    "status": "pago",
     "categoria": "mao-de-obra",
     "obraId": "mvqoexry612dj",
     "obraNome": "Querencia",
     "criadoEm": "2026-12-21",
-    "conciliado": false
+    "conciliado": true,
+    "pagamento": "2026-12-16",
+    "ofxId": "6b22be94-6732-4ffb-9a6d-2f749d55851a",
+    "obs": "Pintor Querencia · TransferÃªncia enviada pelo Pix - Alexsandro Soares Nogueira - â€¢â€¢â€¢.717.651-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 31468531-9"
   },
   {
     "id": "mxxry3f0g2knp",
