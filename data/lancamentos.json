@@ -5402,5 +5402,19 @@
     "conciliado": true,
     "obs": "TransferÃªncia enviada pelo Pix - Jessica Sara dos Santos Bezerra - â€¢â€¢â€¢.117.176-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 62313359-5",
     "criadoEm": "2026-12-21"
+  },
+  {
+    "id": "mxxq4qjdaevhg",
+    "tipo": "despesa",
+    "descricao": "Transferãªncia Enviada Pelo Pix - Jessica Sara Dos Santos Bezerra - Â€¢â€¢â€¢.11",
+    "valor": 60,
+    "vencimento": "2026-12-08",
+    "pagamento": "2026-12-08",
+    "status": "pago",
+    "categoria": "reembolso",
+    "ofxId": "6b180cdf-6cf0-4ce8-8dc8-6fdad2a52f77",
+    "conciliado": true,
+    "obs": "TransferÃªncia enviada pelo Pix - Jessica Sara dos Santos Bezerra - â€¢â€¢â€¢.117.176-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 62313359-5",
+    "criadoEm": "2026-12-21"
   }
 ]
