@@ -5811,5 +5811,19 @@
     "categoria": "mao-de-obra",
     "criadoEm": "2026-12-21",
     "conciliado": false
+  },
+  {
+    "id": "mxxrv5lsomhvi",
+    "tipo": "despesa",
+    "descricao": "Transferãªncia Enviada Pelo Pix - Bus Servicos De Agendamento S A - 17.289.475/0",
+    "valor": 1813.6,
+    "vencimento": "2026-12-10",
+    "pagamento": "2026-12-10",
+    "status": "pago",
+    "categoria": "reembolso",
+    "ofxId": "6b1ad82b-5971-430e-8be9-3c9ff696a311",
+    "conciliado": true,
+    "obs": "TransferÃªncia enviada pelo Pix - BUS SERVICOS DE AGENDAMENTO S A - 17.289.475/0001-42 - CIELO IP S.A. (0362) AgÃªncia: 1 Conta: 4110360005-5",
+    "criadoEm": "2026-12-21"
   }
 ]
