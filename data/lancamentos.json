@@ -6134,12 +6134,16 @@
     "id": "mxxskmiuu3s50",
     "tipo": "receita",
     "descricao": "Parcela Restante Sinop \u0014 Saldo Restante \u0014 Saldo Restante — saldo restante",
-    "valor": 16929.22,
+    "valor": 6000,
     "vencimento": "2026-11-16",
-    "status": "pendente",
+    "status": "pago",
     "obraId": "ms656y0wkhx6y",
     "obraNome": "Sinop",
     "categoria": "Contrato",
-    "criadoEm": "2026-12-21"
+    "criadoEm": "2026-12-21",
+    "pagamento": "2026-12-10",
+    "ofxId": "6b1ad0e0-ed7b-4ca9-860c-52b677c50f2e",
+    "conciliado": true,
+    "obs": "TransferÃªncia recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - STONE IP S.A. (0197) AgÃªncia: 1 Conta: 61834445-1"
   }
 ]
