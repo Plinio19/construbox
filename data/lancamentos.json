@@ -5530,22 +5530,6 @@
     "criadoEm": "2026-12-21"
   },
   {
-    "id": "mxxqp5z5z3q6z",
-    "tipo": "despesa",
-    "descricao": "Ar Condicionado",
-    "valor": 825,
-    "vencimento": "2026-12-04",
-    "pagamento": "2026-12-04",
-    "status": "pago",
-    "obraId": "msdeofmyzr99o",
-    "obraNome": "Itu",
-    "categoria": "outros",
-    "ofxId": "6b12aea0-23ad-4e27-a4e5-ff06b1aab640",
-    "conciliado": true,
-    "obs": "TransferÃªncia enviada pelo Pix - FABIO DE ANDRADE - â€¢â€¢â€¢.982.238-â€¢â€¢ - PICPAY (0380) AgÃªncia: 1 Conta: 125937362-2",
-    "criadoEm": "2026-12-21"
-  },
-  {
     "id": "mxxqqor6rp0vf",
     "tipo": "despesa",
     "descricao": "60 Diass 20% \u0014 Saldo Restante \u0014 Saldo Restante \u0014 Saldo Restante \u0014 Saldo Restante \u0014 Saldo Restante \u0014 Saldo Restante — Saldo Restante",
