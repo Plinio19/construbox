@@ -5374,5 +5374,19 @@
     "conciliado": true,
     "obs": "TransferÃªncia enviada pelo Pix - Deusmarques Pinto Fernandes - â€¢â€¢â€¢.062.426-â€¢â€¢ - MERCADO PAGO IP LTDA. (0323) AgÃªncia: 1 Conta: 3539416669-0",
     "criadoEm": "2026-12-21"
+  },
+  {
+    "id": "mxxq4gjcv3g8c",
+    "tipo": "despesa",
+    "descricao": "Transferãªncia Enviada Pelo Pix - Ricardo Monteiro Menino - Â€¢â€¢â€¢.486.778-â€",
+    "valor": 140,
+    "vencimento": "2026-12-06",
+    "pagamento": "2026-12-06",
+    "status": "pago",
+    "categoria": "reembolso",
+    "ofxId": "6b1552ed-c087-4dc7-b8e0-a542d69525a6",
+    "conciliado": true,
+    "obs": "TransferÃªncia enviada pelo Pix - Ricardo Monteiro Menino - â€¢â€¢â€¢.486.778-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 29224805-6",
+    "criadoEm": "2026-12-21"
   }
 ]
