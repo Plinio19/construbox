@@ -5388,5 +5388,19 @@
     "conciliado": true,
     "obs": "TransferÃªncia enviada pelo Pix - Ricardo Monteiro Menino - â€¢â€¢â€¢.486.778-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 29224805-6",
     "criadoEm": "2026-12-21"
+  },
+  {
+    "id": "mxxq4ldt7xc04",
+    "tipo": "despesa",
+    "descricao": "Transferãªncia Enviada Pelo Pix - Jessica Sara Dos Santos Bezerra - Â€¢â€¢â€¢.11",
+    "valor": 100,
+    "vencimento": "2026-12-07",
+    "pagamento": "2026-12-07",
+    "status": "pago",
+    "categoria": "reembolso",
+    "ofxId": "6b173abf-2c7b-40ba-a0d1-243267ae6bef",
+    "conciliado": true,
+    "obs": "TransferÃªncia enviada pelo Pix - Jessica Sara dos Santos Bezerra - â€¢â€¢â€¢.117.176-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 62313359-5",
+    "criadoEm": "2026-12-21"
   }
 ]
