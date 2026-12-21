@@ -5988,5 +5988,18 @@
     "categoria": "parcela",
     "criadoEm": "2026-12-21",
     "conciliado": false
+  },
+  {
+    "id": "mxxs522g6zson",
+    "tipo": "despesa",
+    "descricao": "Entrega Da Obra  \u0014 Saldo Restante — Saldo Restante — Saldo Restante",
+    "valor": 2230,
+    "vencimento": "2026-10-27",
+    "status": "pendente",
+    "categoria": "mao-de-obra",
+    "obraId": "mvqoexry612dj",
+    "obraNome": "Querencia",
+    "criadoEm": "2026-12-21",
+    "conciliado": false
   }
 ]
