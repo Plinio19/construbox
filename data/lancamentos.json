@@ -5889,5 +5889,19 @@
     "conciliado": true,
     "obs": "TransferÃªncia enviada pelo Pix - MARCIO ANTUNES - â€¢â€¢â€¢.698.458-â€¢â€¢ - BCO SANTANDER (BRASIL) S.A. (0033) AgÃªncia: 2960 Conta: 2087014-7",
     "criadoEm": "2026-12-21"
+  },
+  {
+    "id": "mxxs01fycao1x",
+    "tipo": "despesa",
+    "descricao": "Transferãªncia Recebida Pelo Pix - Hotel In Box Ltda - 51.798.185/0001-62 - Ston",
+    "valor": 3000,
+    "vencimento": "2026-12-14",
+    "pagamento": "2026-12-14",
+    "status": "pago",
+    "categoria": "reembolso",
+    "ofxId": "6b20621e-a3a7-4f7c-b6e6-6f0402b65438",
+    "conciliado": true,
+    "obs": "TransferÃªncia recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - STONE IP S.A. (0197) AgÃªncia: 1 Conta: 61834445-1",
+    "criadoEm": "2026-12-21"
   }
 ]
