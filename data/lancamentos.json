@@ -6003,14 +6003,17 @@
     "id": "mxxs522g6zson",
     "tipo": "despesa",
     "descricao": "Entrega Da Obra  \u0014 Saldo Restante — Saldo Restante — Saldo Restante",
-    "valor": 2230,
+    "valor": 500,
     "vencimento": "2026-10-27",
-    "status": "pendente",
+    "status": "pago",
     "categoria": "mao-de-obra",
     "obraId": "mvqoexry612dj",
     "obraNome": "Querencia",
     "criadoEm": "2026-12-21",
-    "conciliado": false
+    "conciliado": true,
+    "pagamento": "2026-12-14",
+    "ofxId": "6b2068bf-d79b-4813-85a4-3ff177277b8e",
+    "obs": "TransferÃªncia enviada pelo Pix - FRANCISCO JEFERSON RODRIGUES SANTOS - â€¢â€¢â€¢.270.602-â€¢â€¢ - COOP SICREDI SUDOESTE ARAXINGU AgÃªncia: 804 Conta: 27918-0"
   },
   {
     "id": "mxxs6ar2l3uhg",
