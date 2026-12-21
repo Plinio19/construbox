@@ -5844,5 +5844,18 @@
     "conciliado": true,
     "obs": "TransferÃªncia enviada pelo Pix - M A XAVIER EMPREENDEDOR LTDA - 39.297.937/0001-06 - BCO C6 S.A. (0336) AgÃªncia: 1 Conta: 31921789-2",
     "criadoEm": "2026-12-21"
+  },
+  {
+    "id": "mxxrxa4g8od7i",
+    "tipo": "despesa",
+    "descricao": "Entrega Da Obra  \u0014 Saldo Restante — Saldo Restante",
+    "valor": 6000,
+    "vencimento": "2026-10-27",
+    "status": "pendente",
+    "categoria": "mao-de-obra",
+    "obraId": "mvqoexry612dj",
+    "obraNome": "Querencia",
+    "criadoEm": "2026-12-21",
+    "conciliado": false
   }
 ]
