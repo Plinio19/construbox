@@ -6108,5 +6108,19 @@
     "conciliado": true,
     "obs": "TransferÃªncia enviada pelo Pix - Robson Luiz Vieira - â€¢â€¢â€¢.088.977-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 548082596-9",
     "criadoEm": "2026-12-21"
+  },
+  {
+    "id": "mxxskjww8z7f6",
+    "tipo": "despesa",
+    "descricao": "* R$ 3.196,62 – Reembolso Itaobim (uber, Despesas De Viagem E Passagens); * R$ 1.813,60 – Reembolso Querência (passagem); * R$ 400,00 – Despesas De Viagem Querência; * R$ 3.500,00 – Despesas De Viagem Caaporã; * R$ 4.019,00 – Reembolso De Paula.",
+    "valor": 12929.22,
+    "vencimento": "2026-12-18",
+    "pagamento": "2026-12-18",
+    "status": "pago",
+    "categoria": "reembolso",
+    "ofxId": "6b2580c3-54ad-4671-a30c-4b0671b55451",
+    "conciliado": true,
+    "obs": "TransferÃªncia recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - STONE IP S.A. (0197) AgÃªncia: 1 Conta: 61834445-1",
+    "criadoEm": "2026-12-21"
   }
 ]
