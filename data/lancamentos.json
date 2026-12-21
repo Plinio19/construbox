@@ -5509,5 +5509,21 @@
     "conciliado": true,
     "obs": "Excedente do pagamento de R$ 6.850,66",
     "criadoEm": "2026-12-21"
+  },
+  {
+    "id": "mxxq6rsrq6lpx",
+    "tipo": "despesa",
+    "descricao": "Pgamento A Mais Ricardo",
+    "valor": 500,
+    "vencimento": "2026-12-10",
+    "pagamento": "2026-12-10",
+    "status": "pago",
+    "obraId": "muvgdha4idblq",
+    "obraNome": "Itaobim",
+    "categoria": "outros",
+    "ofxId": "6b1a9ec2-2368-4aa0-bb84-6b68f52ad34d",
+    "conciliado": true,
+    "obs": "TransferÃªncia enviada pelo Pix - Ricardo Monteiro Menino - â€¢â€¢â€¢.486.778-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 29224805-6",
+    "criadoEm": "2026-12-21"
   }
 ]
