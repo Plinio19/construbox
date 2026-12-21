@@ -5679,5 +5679,19 @@
     "conciliado": true,
     "obs": "TransferÃªncia enviada pelo Pix - Ricardo Monteiro Menino - â€¢â€¢â€¢.486.778-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 29224805-6",
     "criadoEm": "2026-12-21"
+  },
+  {
+    "id": "mxxrg2pp5hern",
+    "tipo": "despesa",
+    "descricao": "Transferãªncia Enviada Pelo Pix - Quero Passagem Viagens E Turismo Ltda - 18.087",
+    "valor": 1866.62,
+    "vencimento": "2026-12-10",
+    "pagamento": "2026-12-10",
+    "status": "pago",
+    "categoria": "reembolso",
+    "ofxId": "6b1aa7bf-8f17-4f32-b0cc-22b4968bed5c",
+    "conciliado": true,
+    "obs": "TransferÃªncia enviada pelo Pix - QUERO PASSAGEM VIAGENS E TURISMO LTDA - 18.087.991/0001-57 - MERCADO PAGO IP LTDA. (0323) AgÃªncia: 1 Conta: 9402669649-0",
+    "criadoEm": "2026-12-21"
   }
 ]
