@@ -5663,7 +5663,7 @@
     "categoria": "reembolso",
     "ofxId": "6b1ab60f-517d-4508-b8d7-0987185fa402",
     "conciliado": true,
-    "obs": "TransferÃªncia enviada pelo Pix - Ricardo Monteiro Menino - â€¢â€¢â€¢.486.778-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 29224805-6",
+    "obs": "Transferência enviada pelo Pix - Ricardo Monteiro Menino - ⬢⬢⬢.486.778-⬢⬢ - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 29224805-6",
     "criadoEm": "2026-12-21"
   },
   {
@@ -5677,7 +5677,7 @@
     "categoria": "reembolso",
     "ofxId": "6b1ac69a-3619-4e26-bc0a-79fe3a2d672f",
     "conciliado": true,
-    "obs": "TransferÃªncia enviada pelo Pix - Ricardo Monteiro Menino - â€¢â€¢â€¢.486.778-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 29224805-6",
+    "obs": "Transferência enviada pelo Pix - Ricardo Monteiro Menino - ⬢⬢⬢.486.778-⬢⬢ - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 29224805-6",
     "criadoEm": "2026-12-21"
   },
   {
@@ -5691,13 +5691,13 @@
     "categoria": "reembolso",
     "ofxId": "6b1aa7bf-8f17-4f32-b0cc-22b4968bed5c",
     "conciliado": true,
-    "obs": "TransferÃªncia enviada pelo Pix - QUERO PASSAGEM VIAGENS E TURISMO LTDA - 18.087.991/0001-57 - MERCADO PAGO IP LTDA. (0323) AgÃªncia: 1 Conta: 9402669649-0",
+    "obs": "Transferência enviada pelo Pix - QUERO PASSAGEM VIAGENS E TURISMO LTDA - 18.087.991/0001-57 - MERCADO PAGO IP LTDA. (0323) Agência: 1 Conta: 9402669649-0",
     "criadoEm": "2026-12-21"
   },
   {
     "id": "mxhrxj7e4eq0a",
     "tipo": "receita",
-    "descricao": "Caapora — 20% EMTRADA ",
+    "descricao": "Caapora \u0014 20% EMTRADA ",
     "valor": 24000,
     "vencimento": "2026-12-10",
     "status": "pendente",
@@ -5711,7 +5711,7 @@
   {
     "id": "mxhrxk4y069cp",
     "tipo": "receita",
-    "descricao": "Caapora — 20% MARCO 1 ",
+    "descricao": "Caapora \u0014 20% MARCO 1 ",
     "valor": 24000,
     "vencimento": "2026-12-10",
     "status": "pendente",
@@ -5725,7 +5725,7 @@
   {
     "id": "mxhrxkm1hvhzs",
     "tipo": "receita",
-    "descricao": "Caapora — 20% MARCO 2",
+    "descricao": "Caapora \u0014 20% MARCO 2",
     "valor": 24000,
     "vencimento": "2026-12-10",
     "status": "pendente",
@@ -5739,7 +5739,7 @@
   {
     "id": "mxhryhptogkj5",
     "tipo": "receita",
-    "descricao": "Caapora — 40% FINAL",
+    "descricao": "Caapora \u0014 40% FINAL",
     "valor": 48000,
     "vencimento": "2026-12-10",
     "status": "pendente",
@@ -5760,6 +5760,22 @@
     "categoria": "mao-de-obra",
     "obraId": "mxhsm4hsp7nxs",
     "obraNome": "Caapora",
+    "criadoEm": "2026-12-21"
+  },
+  {
+    "id": "mxxrm1esddskg",
+    "tipo": "despesa",
+    "descricao": "Transferãªncia Enviada Pelo Pix - Marli Aparecida Dos Santos - Â€¢â€¢â€¢.328.178",
+    "valor": 2500,
+    "vencimento": "2026-12-10",
+    "pagamento": "2026-12-10",
+    "status": "pago",
+    "socioId": "ms4wjecaxu682",
+    "socioNome": "Plinio de Paula Gomes Filho",
+    "categoria": "distribuicao",
+    "ofxId": "6b1ad60e-f83c-45b4-b517-eaa74a024ab3",
+    "conciliado": true,
+    "obs": "TransferÃªncia enviada pelo Pix - Marli Aparecida dos Santos - â€¢â€¢â€¢.328.178-â€¢â€¢ - BCO C6 S.A. (0336) AgÃªncia: 1 Conta: 29152810-4",
     "criadoEm": "2026-12-21"
   }
 ]
