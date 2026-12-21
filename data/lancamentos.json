@@ -6080,5 +6080,19 @@
     "obraNome": "Querencia",
     "criadoEm": "2026-12-21",
     "conciliado": false
+  },
+  {
+    "id": "mxxsaogsjt9vt",
+    "tipo": "despesa",
+    "descricao": "Transferãªncia Enviada Pelo Pix - Ricardo Monteiro Menino - Â€¢â€¢â€¢.486.778-â€",
+    "valor": 220,
+    "vencimento": "2026-12-11",
+    "pagamento": "2026-12-11",
+    "status": "pago",
+    "categoria": "reembolso",
+    "ofxId": "6b1bf179-bc3f-4484-b695-28635e2da806",
+    "conciliado": true,
+    "obs": "TransferÃªncia enviada pelo Pix - Ricardo Monteiro Menino - â€¢â€¢â€¢.486.778-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 29224805-6",
+    "criadoEm": "2026-12-21"
   }
 ]
