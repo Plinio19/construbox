@@ -5972,5 +5972,18 @@
     "categoria": "mao-de-obra",
     "criadoEm": "2026-12-21",
     "conciliado": false
+  },
+  {
+    "id": "mxxs4h40p8tlb",
+    "tipo": "receita",
+    "descricao": "Querencia \u0014 60 Dias 20%  \u0014 Saldo Restante \u0014 Saldo Restante \u0014 Saldo Restante — Saldo Restante",
+    "valor": 13200,
+    "vencimento": "2026-10-27",
+    "status": "pendente",
+    "obraId": "mvqoexry612dj",
+    "obraNome": "Querencia",
+    "categoria": "parcela",
+    "criadoEm": "2026-12-21",
+    "conciliado": false
   }
 ]
