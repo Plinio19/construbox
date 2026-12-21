@@ -6145,5 +6145,17 @@
     "ofxId": "6b1ad0e0-ed7b-4ca9-860c-52b677c50f2e",
     "conciliado": true,
     "obs": "TransferÃªncia recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - STONE IP S.A. (0197) AgÃªncia: 1 Conta: 61834445-1"
+  },
+  {
+    "id": "mxxso8ed2uwdd",
+    "tipo": "receita",
+    "descricao": "Parcela Restante Sinop \u0014 Saldo Restante \u0014 Saldo Restante — saldo restante — saldo restante",
+    "valor": 10929.220000000001,
+    "vencimento": "2026-11-16",
+    "status": "pendente",
+    "obraId": "ms656y0wkhx6y",
+    "obraNome": "Sinop",
+    "categoria": "Contrato",
+    "criadoEm": "2026-12-21"
   }
 ]
