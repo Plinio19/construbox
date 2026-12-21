@@ -2394,15 +2394,19 @@
     "id": "mtbsok7498pmd",
     "tipo": "receita",
     "descricao": "IBIRAÇU — ENTREGA DA OBRA",
-    "valor": 40000,
+    "valor": 3500,
     "vencimento": "2026-08-27",
-    "status": "pendente",
+    "status": "pago",
     "categoria": "parcela",
     "obraId": "mtbsqkui92pnr",
     "obraNome": "IBIRAÇU",
     "clienteId": "mrz62fjbnfipo",
     "clienteNome": "HOTEL IN BOX LTDA",
-    "criadoEm": "2026-08-27"
+    "criadoEm": "2026-08-27",
+    "pagamento": "2026-12-17",
+    "ofxId": "6b244690-24bb-428d-9fb7-c085c982b6ef",
+    "conciliado": true,
+    "obs": "TransferÃªncia recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - STONE IP S.A. (0197) AgÃªncia: 1 Conta: 61834445-1"
   },
   {
     "id": "mtbsq467m5wco",
