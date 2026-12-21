@@ -5360,5 +5360,19 @@
     "conciliado": true,
     "obs": "TransferÃªncia enviada pelo Pix - Marli Aparecida dos Santos - â€¢â€¢â€¢.328.178-â€¢â€¢ - BCO C6 S.A. (0336) AgÃªncia: 1 Conta: 29152810-4",
     "criadoEm": "2026-12-21"
+  },
+  {
+    "id": "mxxq4czsj8h4a",
+    "tipo": "despesa",
+    "descricao": "Transferãªncia Enviada Pelo Pix - Deusmarques Pinto Fernandes - Â€¢â€¢â€¢.062.42",
+    "valor": 60,
+    "vencimento": "2026-12-07",
+    "pagamento": "2026-12-07",
+    "status": "pago",
+    "categoria": "reembolso",
+    "ofxId": "6b16a209-b46b-4e09-a8be-0ccccfe624c8",
+    "conciliado": true,
+    "obs": "TransferÃªncia enviada pelo Pix - Deusmarques Pinto Fernandes - â€¢â€¢â€¢.062.426-â€¢â€¢ - MERCADO PAGO IP LTDA. (0323) AgÃªncia: 1 Conta: 3539416669-0",
+    "criadoEm": "2026-12-21"
   }
 ]
