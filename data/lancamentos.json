@@ -5774,13 +5774,17 @@
     "id": "mxhryz4o26su9",
     "tipo": "despesa",
     "descricao": "Mão de Obra ernandes",
-    "valor": 55000,
+    "valor": 7000,
     "vencimento": "2026-12-10",
-    "status": "pendente",
+    "status": "pago",
     "categoria": "mao-de-obra",
     "obraId": "mxhsm4hsp7nxs",
     "obraNome": "Caapora",
-    "criadoEm": "2026-12-21"
+    "criadoEm": "2026-12-21",
+    "pagamento": "2026-12-18",
+    "ofxId": "6b251f6a-a543-4c23-a049-8e54edc62f52",
+    "conciliado": true,
+    "obs": "TransferÃªncia enviada pelo Pix - Ernandes Vieira Pereira - â€¢â€¢â€¢.854.163-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 9423015-3"
   },
   {
     "id": "mxxrm1esddskg",
