@@ -5607,5 +5607,19 @@
     "conciliado": true,
     "obs": "TransferÃªncia enviada pelo Pix - 68 031 748 BRUNA KALINE SANTOS SILVA - 68.031.748/0001-95 - CC CREDIVALE LTDA. - SICOOB CREDIVALE AgÃªncia: 3053 Conta: 67465-6",
     "criadoEm": "2026-12-21"
+  },
+  {
+    "id": "mxxqzx52v313p",
+    "tipo": "despesa",
+    "descricao": "Transferãªncia Recebida Pelo Pix - Hotel In Box Ltda - 51.798.185/0001-62 - Asaa",
+    "valor": 2500,
+    "vencimento": "2026-12-10",
+    "pagamento": "2026-12-10",
+    "status": "pago",
+    "categoria": "reembolso",
+    "ofxId": "6b1a7baf-0364-4778-9da4-a9bef0925187",
+    "conciliado": true,
+    "obs": "TransferÃªncia recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - ASAAS IP S.A. (0461) AgÃªncia: 1 Conta: 4719389-1",
+    "criadoEm": "2026-12-21"
   }
 ]
