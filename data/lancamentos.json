@@ -6035,5 +6035,18 @@
     "categoria": "mao-de-obra",
     "criadoEm": "2026-12-21",
     "conciliado": false
+  },
+  {
+    "id": "mxxs7shibyx01",
+    "tipo": "despesa",
+    "descricao": "Mão De Obra Ernandes — Saldo Restante",
+    "valor": 48000,
+    "vencimento": "2026-12-10",
+    "status": "pendente",
+    "categoria": "mao-de-obra",
+    "obraId": "mxhsm4hsp7nxs",
+    "obraNome": "Caapora",
+    "criadoEm": "2026-12-21",
+    "conciliado": false
   }
 ]
