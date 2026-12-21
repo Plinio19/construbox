@@ -5693,5 +5693,73 @@
     "conciliado": true,
     "obs": "TransferÃªncia enviada pelo Pix - QUERO PASSAGEM VIAGENS E TURISMO LTDA - 18.087.991/0001-57 - MERCADO PAGO IP LTDA. (0323) AgÃªncia: 1 Conta: 9402669649-0",
     "criadoEm": "2026-12-21"
+  },
+  {
+    "id": "mxhrxj7e4eq0a",
+    "tipo": "receita",
+    "descricao": "Caapora — 20% EMTRADA ",
+    "valor": 24000,
+    "vencimento": "2026-12-10",
+    "status": "pendente",
+    "categoria": "parcela",
+    "obraId": "mxhsm4hsp7nxs",
+    "obraNome": "Caapora",
+    "clienteId": "mrz62fjbnfipo",
+    "clienteNome": "HOTEL IN BOX LTDA",
+    "criadoEm": "2026-12-21"
+  },
+  {
+    "id": "mxhrxk4y069cp",
+    "tipo": "receita",
+    "descricao": "Caapora — 20% MARCO 1 ",
+    "valor": 24000,
+    "vencimento": "2026-12-10",
+    "status": "pendente",
+    "categoria": "parcela",
+    "obraId": "mxhsm4hsp7nxs",
+    "obraNome": "Caapora",
+    "clienteId": "mrz62fjbnfipo",
+    "clienteNome": "HOTEL IN BOX LTDA",
+    "criadoEm": "2026-12-21"
+  },
+  {
+    "id": "mxhrxkm1hvhzs",
+    "tipo": "receita",
+    "descricao": "Caapora — 20% MARCO 2",
+    "valor": 24000,
+    "vencimento": "2026-12-10",
+    "status": "pendente",
+    "categoria": "parcela",
+    "obraId": "mxhsm4hsp7nxs",
+    "obraNome": "Caapora",
+    "clienteId": "mrz62fjbnfipo",
+    "clienteNome": "HOTEL IN BOX LTDA",
+    "criadoEm": "2026-12-21"
+  },
+  {
+    "id": "mxhryhptogkj5",
+    "tipo": "receita",
+    "descricao": "Caapora — 40% FINAL",
+    "valor": 48000,
+    "vencimento": "2026-12-10",
+    "status": "pendente",
+    "categoria": "parcela",
+    "obraId": "mxhsm4hsp7nxs",
+    "obraNome": "Caapora",
+    "clienteId": "mrz62fjbnfipo",
+    "clienteNome": "HOTEL IN BOX LTDA",
+    "criadoEm": "2026-12-21"
+  },
+  {
+    "id": "mxhryz4o26su9",
+    "tipo": "despesa",
+    "descricao": "Mão de Obra ernandes",
+    "valor": 55000,
+    "vencimento": "2026-12-10",
+    "status": "pendente",
+    "categoria": "mao-de-obra",
+    "obraId": "mxhsm4hsp7nxs",
+    "obraNome": "Caapora",
+    "criadoEm": "2026-12-21"
   }
 ]
