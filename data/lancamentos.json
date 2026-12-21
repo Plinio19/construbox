@@ -5276,5 +5276,19 @@
     "conciliado": true,
     "obs": "TransferÃªncia enviada pelo Pix - Deusmarques Pinto Fernandes - â€¢â€¢â€¢.062.426-â€¢â€¢ - MERCADO PAGO IP LTDA. (0323) AgÃªncia: 1 Conta: 3539416669-0",
     "criadoEm": "2026-12-21"
+  },
+  {
+    "id": "mxxq161wc8rpf",
+    "tipo": "despesa",
+    "descricao": "Transferãªncia Enviada Pelo Pix - Jessica Sara Dos Santos Bezerra - Â€¢â€¢â€¢.11",
+    "valor": 85,
+    "vencimento": "2026-11-23",
+    "pagamento": "2026-11-23",
+    "status": "pago",
+    "categoria": "reembolso",
+    "ofxId": "6b04a6ee-5d94-45c7-802f-b84158db306a",
+    "conciliado": true,
+    "obs": "TransferÃªncia enviada pelo Pix - Jessica Sara dos Santos Bezerra - â€¢â€¢â€¢.117.176-â€¢â€¢ - NU PAGAMENTOS - IP (0260) AgÃªncia: 1 Conta: 62313359-5",
+    "criadoEm": "2026-12-21"
   }
 ]
