@@ -5493,5 +5493,21 @@
     "pagamento": "2026-12-10",
     "ofxId": "6b1a9e5f-c5a8-4ddc-b2e9-993011c237ae",
     "obs": "TransferÃªncia enviada pelo Pix - MARCIO ANTUNES - â€¢â€¢â€¢.698.458-â€¢â€¢ - BCO SANTANDER (BRASIL) S.A. (0033) AgÃªncia: 2960 Conta: 2087014-7"
+  },
+  {
+    "id": "mxxq6g2f21vxy",
+    "tipo": "despesa",
+    "descricao": "Adiantamento — Itaobim",
+    "valor": 1683.33,
+    "vencimento": "2026-12-10",
+    "pagamento": "2026-12-10",
+    "status": "pago",
+    "obraId": "muvgdha4idblq",
+    "obraNome": "Itaobim",
+    "categoria": "adiantamento",
+    "ofxId": "6b1a9e5f-c5a8-4ddc-b2e9-993011c237ae",
+    "conciliado": true,
+    "obs": "Excedente do pagamento de R$ 6.850,66",
+    "criadoEm": "2026-12-21"
   }
 ]
