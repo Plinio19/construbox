@@ -5132,5 +5132,21 @@
     "conciliado": true,
     "obs": "Transferência enviada pelo Pix - Marli Aparecida dos Santos - ⬢⬢⬢.328.178-⬢⬢ - BCO C6 S.A. (0336) Agência: 1 Conta: 29152810-4",
     "criadoEm": "2026-12-10"
+  },
+  {
+    "id": "mxxpzoirxvuk7",
+    "tipo": "despesa",
+    "descricao": "Aluguel De Maquinario",
+    "valor": 200,
+    "vencimento": "2026-11-18",
+    "pagamento": "2026-11-18",
+    "status": "pago",
+    "obraId": "muvgdha4idblq",
+    "obraNome": "Itaobim",
+    "categoria": "outros",
+    "ofxId": "6afd88ff-8811-4429-b9c4-4633a1a545b3",
+    "conciliado": true,
+    "obs": "TransferÃªncia enviada pelo Pix - Deusmarques Pinto Fernandes - â€¢â€¢â€¢.062.426-â€¢â€¢ - MERCADO PAGO IP LTDA. (0323) AgÃªncia: 1 Conta: 3539416669-0",
+    "criadoEm": "2026-12-21"
   }
 ]
