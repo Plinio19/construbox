@@ -5557,5 +5557,23 @@
     "categoria": "mao-de-obra",
     "criadoEm": "2026-12-21",
     "conciliado": false
+  },
+  {
+    "id": "mxxqsq45cq5nz",
+    "tipo": "receita",
+    "descricao": "Diarias",
+    "valor": 3800,
+    "vencimento": "2026-12-10",
+    "pagamento": "2026-12-10",
+    "status": "pago",
+    "obraId": "muvgdha4idblq",
+    "obraNome": "Itaobim",
+    "clienteId": "mrz62fjbnfipo",
+    "clienteNome": "HOTEL IN BOX LTDA",
+    "categoria": "adiantamento",
+    "ofxId": "6b1aa3c6-d5d6-4c85-aed5-9ad9b35c9c9e",
+    "conciliado": true,
+    "obs": "TransferÃªncia recebida pelo Pix - HOTEL IN BOX LTDA - 51.798.185/0001-62 - ASAAS IP S.A. (0461) AgÃªncia: 1 Conta: 4719389-1",
+    "criadoEm": "2026-12-21"
   }
 ]
