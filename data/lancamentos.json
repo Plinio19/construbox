@@ -6051,5 +6051,18 @@
     "obraNome": "Caapora",
     "criadoEm": "2026-12-21",
     "conciliado": false
+  },
+  {
+    "id": "mxxs82qiq8ie7",
+    "tipo": "despesa",
+    "descricao": "Mão De Obra Chave Na Mão — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante — Saldo Restante",
+    "valor": 13000,
+    "vencimento": "2026-08-27",
+    "status": "pendente",
+    "obraId": "mtbsqkui92pnr",
+    "obraNome": "IBIRAÇU",
+    "categoria": "mao-de-obra",
+    "criadoEm": "2026-12-21",
+    "conciliado": false
   }
 ]
